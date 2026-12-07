@@ -1,0 +1,7262 @@
+{
+"hancock_001_q00": {
+"preds": {
+"frozen": {
+"config": {
+"q0_magnification": 10,
+"q0_rule": "mean_prob",
+"q1_magnification": 20,
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "D",
+"patient_id": "001",
+"qid": "hancock_001_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 0.25760558262125643, \"B\": 0.18671542771922792, \"C\": 0.2407104297268057, \"D\": 0.31496855993271}}",
+"single_scc_option": false
+},
+"m10_k8_majority_vote_frac_argmax_present0.25": {
+"config": {
+"magnification": 10,
+"q0_rule": "majority_vote",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "D",
+"patient_id": "001",
+"qid": "hancock_001_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 2.0002576055826213, \"B\": 1.0001867154277193, \"C\": 2.000240710429727, \"D\": 3.0003149685599326}}",
+"single_scc_option": false
+},
+"m10_k8_majority_vote_max_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "majority_vote",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "D",
+"patient_id": "001",
+"qid": "hancock_001_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 2.0002576055826213, \"B\": 1.0001867154277193, \"C\": 2.000240710429727, \"D\": 3.0003149685599326}}",
+"single_scc_option": false
+},
+"m10_k8_majority_vote_max_prob0.7": {
+"config": {
+"magnification": 10,
+"q0_rule": "majority_vote",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "D",
+"patient_id": "001",
+"qid": "hancock_001_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 2.0002576055826213, \"B\": 1.0001867154277193, \"C\": 2.000240710429727, \"D\": 3.0003149685599326}}",
+"single_scc_option": false
+},
+"m10_k8_majority_vote_top3_mean_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "majority_vote",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "D",
+"patient_id": "001",
+"qid": "hancock_001_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 2.0002576055826213, \"B\": 1.0001867154277193, \"C\": 2.000240710429727, \"D\": 3.0003149685599326}}",
+"single_scc_option": false
+},
+"m10_k8_mean_logit_frac_argmax_present0.25": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_logit",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "D",
+"patient_id": "001",
+"qid": "hancock_001_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 1.553809854615322, \"B\": 1.3797573673580505, \"C\": 1.667402098620063, \"D\": 1.7711601120925016}}",
+"single_scc_option": false
+},
+"m10_k8_mean_logit_max_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_logit",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "D",
+"patient_id": "001",
+"qid": "hancock_001_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 1.553809854615322, \"B\": 1.3797573673580505, \"C\": 1.667402098620063, \"D\": 1.7711601120925016}}",
+"single_scc_option": false
+},
+"m10_k8_mean_logit_max_prob0.7": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_logit",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "D",
+"patient_id": "001",
+"qid": "hancock_001_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 1.553809854615322, \"B\": 1.3797573673580505, \"C\": 1.667402098620063, \"D\": 1.7711601120925016}}",
+"single_scc_option": false
+},
+"m10_k8_mean_logit_top3_mean_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_logit",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "D",
+"patient_id": "001",
+"qid": "hancock_001_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 1.553809854615322, \"B\": 1.3797573673580505, \"C\": 1.667402098620063, \"D\": 1.7711601120925016}}",
+"single_scc_option": false
+},
+"m10_k8_mean_prob_frac_argmax_present0.25": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_prob",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "D",
+"patient_id": "001",
+"qid": "hancock_001_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 0.25760558262125643, \"B\": 0.18671542771922792, \"C\": 0.2407104297268057, \"D\": 0.31496855993271}}",
+"single_scc_option": false
+},
+"m10_k8_mean_prob_max_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_prob",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "D",
+"patient_id": "001",
+"qid": "hancock_001_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 0.25760558262125643, \"B\": 0.18671542771922792, \"C\": 0.2407104297268057, \"D\": 0.31496855993271}}",
+"single_scc_option": false
+},
+"m10_k8_mean_prob_max_prob0.7": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_prob",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "D",
+"patient_id": "001",
+"qid": "hancock_001_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 0.25760558262125643, \"B\": 0.18671542771922792, \"C\": 0.2407104297268057, \"D\": 0.31496855993271}}",
+"single_scc_option": false
+},
+"m10_k8_mean_prob_top3_mean_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_prob",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "D",
+"patient_id": "001",
+"qid": "hancock_001_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 0.25760558262125643, \"B\": 0.18671542771922792, \"C\": 0.2407104297268057, \"D\": 0.31496855993271}}",
+"single_scc_option": false
+},
+"m20_k8_majority_vote_frac_argmax_present0.25": {
+"config": {
+"magnification": 20,
+"q0_rule": "majority_vote",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "001",
+"qid": "hancock_001_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 1.0002240191307863, \"B\": 1.0002550574980078, \"C\": 4.000319870816486, \"D\": 2.0002010525547202}}",
+"single_scc_option": false
+},
+"m20_k8_majority_vote_max_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "majority_vote",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "001",
+"qid": "hancock_001_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 1.0002240191307863, \"B\": 1.0002550574980078, \"C\": 4.000319870816486, \"D\": 2.0002010525547202}}",
+"single_scc_option": false
+},
+"m20_k8_majority_vote_max_prob0.7": {
+"config": {
+"magnification": 20,
+"q0_rule": "majority_vote",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "001",
+"qid": "hancock_001_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 1.0002240191307863, \"B\": 1.0002550574980078, \"C\": 4.000319870816486, \"D\": 2.0002010525547202}}",
+"single_scc_option": false
+},
+"m20_k8_majority_vote_top3_mean_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "majority_vote",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "001",
+"qid": "hancock_001_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 1.0002240191307863, \"B\": 1.0002550574980078, \"C\": 4.000319870816486, \"D\": 2.0002010525547202}}",
+"single_scc_option": false
+},
+"m20_k8_mean_logit_frac_argmax_present0.25": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_logit",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "001",
+"qid": "hancock_001_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 2.146944263395325, \"B\": 2.164783994244575, \"C\": 2.3913166160176167, \"D\": 1.864615223682834}}",
+"single_scc_option": false
+},
+"m20_k8_mean_logit_max_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_logit",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "001",
+"qid": "hancock_001_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 2.146944263395325, \"B\": 2.164783994244575, \"C\": 2.3913166160176167, \"D\": 1.864615223682834}}",
+"single_scc_option": false
+},
+"m20_k8_mean_logit_max_prob0.7": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_logit",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "001",
+"qid": "hancock_001_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 2.146944263395325, \"B\": 2.164783994244575, \"C\": 2.3913166160176167, \"D\": 1.864615223682834}}",
+"single_scc_option": false
+},
+"m20_k8_mean_logit_top3_mean_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_logit",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "001",
+"qid": "hancock_001_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 2.146944263395325, \"B\": 2.164783994244575, \"C\": 2.3913166160176167, \"D\": 1.864615223682834}}",
+"single_scc_option": false
+},
+"m20_k8_mean_prob_frac_argmax_present0.25": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_prob",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "001",
+"qid": "hancock_001_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 0.22401913078620073, \"B\": 0.2550574980077727, \"C\": 0.31987081648578936, \"D\": 0.20105255472023717}}",
+"single_scc_option": false
+},
+"m20_k8_mean_prob_max_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_prob",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "001",
+"qid": "hancock_001_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 0.22401913078620073, \"B\": 0.2550574980077727, \"C\": 0.31987081648578936, \"D\": 0.20105255472023717}}",
+"single_scc_option": false
+},
+"m20_k8_mean_prob_max_prob0.7": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_prob",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "001",
+"qid": "hancock_001_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 0.22401913078620073, \"B\": 0.2550574980077727, \"C\": 0.31987081648578936, \"D\": 0.20105255472023717}}",
+"single_scc_option": false
+},
+"m20_k8_mean_prob_top3_mean_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_prob",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "001",
+"qid": "hancock_001_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 0.22401913078620073, \"B\": 0.2550574980077727, \"C\": 0.31987081648578936, \"D\": 0.20105255472023717}}",
+"single_scc_option": false
+}
+},
+"raw": {
+"by_mag": {
+"10": {
+"classes": {
+"A": [
+"adenocarcinoma"
+],
+"B": [
+"basaloid squamous cell carcinoma",
+"basaloid squamous carcinoma",
+"basaloid carcinoma"
+],
+"C": [
+"keratinizing squamous cell carcinoma",
+"squamous cell carcinoma with keratinization",
+"keratinizing squamous carcinoma with keratin pearls"
+],
+"D": [
+"lymphoma"
+]
+},
+"crops": [
+"C4_10x_896.png",
+"C5_10x_896.png",
+"D3_10x_896.png",
+"D4_10x_896.png",
+"D5_10x_896.png",
+"E2_10x_896.png",
+"E3_10x_896.png",
+"E4_10x_896.png"
+],
+"q0": [
+{
+"cached": false,
+"logits": {
+"A": 0.50829294373351,
+"B": 0.9377687536340209,
+"C": 1.5136574216876877,
+"D": 0.2399284982638656
+},
+"probs": {
+"A": 0.16572797901452557,
+"B": 0.2546330714779122,
+"C": 0.45291851991593335,
+"D": 0.12672042959162885
+},
+"top": "C"
+},
+{
+"cached": false,
+"logits": {
+"A": 2.3371023140610645,
+"B": 0.480307846087685,
+"C": 0.6051659944752451,
+"D": 0.18888236217989696
+},
+"probs": {
+"A": 0.6897476474563964,
+"B": 0.1077195762794252,
+"C": 0.1220449577240563,
+"D": 0.08048781854012207
+},
+"top": "A"
+},
+{
+"cached": false,
+"logits": {
+"A": 2.6181260715798182,
+"B": 1.1636219718230947,
+"C": 1.3519631237961725,
+"D": 2.9036404433036114
+},
+"probs": {
+"A": 0.35138595184107746,
+"B": 0.08205428968406919,
+"C": 0.09905965550200986,
+"D": 0.46750010297284345
+},
+"top": "D"
+},
+{
+"cached": false,
+"logits": {
+"A": 0.3155064770881222,
+"B": 3.919904704088253,
+"C": 2.05391776883112,
+"D": 3.7961132404871725
+},
+"probs": {
+"A": 0.013170497012255391,
+"B": 0.4841416263098604,
+"C": 0.07491772751775792,
+"D": 0.4277701491601263
+},
+"top": "B"
+},
+{
+"cached": false,
+"logits": {
+"A": 2.0817338276942867,
+"B": 2.6492189555894705,
+"C": 3.4189026009382366,
+"D": 0.09769106493539005
+},
+"probs": {
+"A": 0.14904053497162315,
+"B": 0.26288152190691544,
+"C": 0.5675830538142136,
+"D": 0.020494889307247865
+},
+"top": "C"
+},
+{
+"cached": false,
+"logits": {
+"A": 1.9625152327129383,
+"B": 1.219248129084595,
+"C": 0.8364356062671904,
+"D": 0.9213147712537509
+},
+"probs": {
+"A": 0.46449181639741766,
+"B": 0.2208926498856906,
+"C": 0.15063569615835876,
+"D": 0.16397983755853313
+},
+"top": "A"
+},
+{
+"cached": false,
+"logits": {
+"A": 1.403787696587306,
+"B": 0.6392801188993524,
+"C": 1.4558571252737715,
+"D": 3.844255199686003
+},
+"probs": {
+"A": 0.07144174892746386,
+"B": 0.033260644115517976,
+"C": 0.07526023036047182,
+"D": 0.8200373765965464
+},
+"top": "D"
+},
+{
+"cached": false,
+"logits": {
+"A": 1.2034142734655304,
+"B": 0.028708459657934882,
+"C": 2.10331714769108,
+"D": 2.1774553166303225
+},
+"probs": {
+"A": 0.1558384853492918,
+"B": 0.048140042094432546,
+"C": 0.3832635968216438,
+"D": 0.4127578757346319
+},
+"top": "D"
+}
+]
+},
+"20": {
+"classes": {
+"A": [
+"adenocarcinoma"
+],
+"B": [
+"basaloid squamous cell carcinoma",
+"basaloid squamous carcinoma",
+"basaloid carcinoma"
+],
+"C": [
+"keratinizing squamous cell carcinoma",
+"squamous cell carcinoma with keratinization",
+"keratinizing squamous carcinoma with keratin pearls"
+],
+"D": [
+"lymphoma"
+]
+},
+"crops": [
+"C4_20x_896.png",
+"C5_20x_896.png",
+"D3_20x_896.png",
+"D4_20x_896.png",
+"D5_20x_896.png",
+"E2_20x_896.png",
+"E3_20x_896.png",
+"E4_20x_896.png"
+],
+"q0": [
+{
+"cached": false,
+"logits": {
+"A": 2.593487894146913,
+"B": 1.5825825680841545,
+"C": 0.3267231182290982,
+"D": 0.2219064367953799
+},
+"probs": {
+"A": 0.6406686084960825,
+"B": 0.23313251032395652,
+"C": 0.06640335324539567,
+"D": 0.059795527934565246
+},
+"top": "A"
+},
+{
+"cached": false,
+"logits": {
+"A": 2.966982064663295,
+"B": 3.3388640486516983,
+"C": 3.6057119134492823,
+"D": 1.8122717030210318
+},
+"probs": {
+"A": 0.21460681878987437,
+"B": 0.31127899127415437,
+"C": 0.4064811079071572,
+"D": 0.06763308202881393
+},
+"top": "C"
+},
+{
+"cached": false,
+"logits": {
+"A": 1.1115437216486765,
+"B": 3.6008529425175753,
+"C": 2.4763905093902654,
+"D": 0.5692048412087465
+},
+"probs": {
+"A": 0.056981818879454076,
+"B": 0.6867988611300946,
+"C": 0.22309083886094921,
+"D": 0.03312848112950214
+},
+"top": "B"
+},
+{
+"cached": false,
+"logits": {
+"A": 1.177547286602693,
+"B": 1.744798049020651,
+"C": 3.120985932408925,
+"D": 1.2263007894933695
+},
+"probs": {
+"A": 0.09262608647019639,
+"B": 0.16333798403879723,
+"C": 0.6467821042122565,
+"D": 0.09725382527874986
+},
+"top": "C"
+},
+{
+"cached": false,
+"logits": {
+"A": 2.003633856989971,
+"B": 3.7359106383270406,
+"C": 0.8852859071067516,
+"D": 3.780775295542198
+},
+"probs": {
+"A": 0.07755990273145932,
+"B": 0.43848576906048936,
+"C": 0.02534807084578571,
+"D": 0.4586062573622655
+},
+"top": "D"
+},
+{
+"cached": false,
+"logits": {
+"A": 3.0683807771432865,
+"B": 1.3962300655978956,
+"C": 2.174638877787523,
+"D": 3.7765614853239944
+},
+"probs": {
+"A": 0.27569027960470316,
+"B": 0.0517863887201583,
+"C": 0.1127909562663325,
+"D": 0.5597323754088062
+},
+"top": "D"
+},
+{
+"cached": false,
+"logits": {
+"A": 2.8831698228818072,
+"B": 0.07566571686659555,
+"C": 3.3846366038701894,
+"D": 0.9471076099340683
+},
+"probs": {
+"A": 0.3501685324185575,
+"B": 0.021134577721661173,
+"C": 0.5781777461990999,
+"D": 0.05051914366068145
+},
+"top": "C"
+},
+{
+"cached": false,
+"logits": {
+"A": 1.3708086830859592,
+"B": 1.8433679248909904,
+"C": 3.156160065898899,
+"D": 2.5827936281438846
+},
+"probs": {
+"A": 0.08385099889927863,
+"B": 0.13450490179286995,
+"C": 0.4998923543493385,
+"D": 0.281751744958513
+},
+"top": "C"
+}
+]
+}
+},
+"qid": "hancock_001_q00"
+}
+},
+"hancock_001_q01": {
+"preds": {
+"frozen": {
+"config": {
+"q0_magnification": 10,
+"q0_rule": "mean_prob",
+"q1_magnification": 20,
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "B",
+"patient_id": "001",
+"qid": "hancock_001_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": false}}",
+"single_scc_option": false
+},
+"m10_k8_majority_vote_frac_argmax_present0.25": {
+"config": {
+"magnification": 10,
+"q0_rule": "majority_vote",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "001",
+"qid": "hancock_001_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": true}}",
+"single_scc_option": false
+},
+"m10_k8_majority_vote_max_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "majority_vote",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "001",
+"qid": "hancock_001_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": true}}",
+"single_scc_option": false
+},
+"m10_k8_majority_vote_max_prob0.7": {
+"config": {
+"magnification": 10,
+"q0_rule": "majority_vote",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "B",
+"patient_id": "001",
+"qid": "hancock_001_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": false}}",
+"single_scc_option": false
+},
+"m10_k8_majority_vote_top3_mean_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "majority_vote",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "001",
+"qid": "hancock_001_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": true}}",
+"single_scc_option": false
+},
+"m10_k8_mean_logit_frac_argmax_present0.25": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_logit",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "001",
+"qid": "hancock_001_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": true}}",
+"single_scc_option": false
+},
+"m10_k8_mean_logit_max_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_logit",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "001",
+"qid": "hancock_001_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": true}}",
+"single_scc_option": false
+},
+"m10_k8_mean_logit_max_prob0.7": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_logit",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "B",
+"patient_id": "001",
+"qid": "hancock_001_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": false}}",
+"single_scc_option": false
+},
+"m10_k8_mean_logit_top3_mean_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_logit",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "001",
+"qid": "hancock_001_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": true}}",
+"single_scc_option": false
+},
+"m10_k8_mean_prob_frac_argmax_present0.25": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_prob",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "001",
+"qid": "hancock_001_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": true}}",
+"single_scc_option": false
+},
+"m10_k8_mean_prob_max_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_prob",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "001",
+"qid": "hancock_001_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": true}}",
+"single_scc_option": false
+},
+"m10_k8_mean_prob_max_prob0.7": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_prob",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "B",
+"patient_id": "001",
+"qid": "hancock_001_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": false}}",
+"single_scc_option": false
+},
+"m10_k8_mean_prob_top3_mean_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_prob",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "001",
+"qid": "hancock_001_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": true}}",
+"single_scc_option": false
+},
+"m20_k8_majority_vote_frac_argmax_present0.25": {
+"config": {
+"magnification": 20,
+"q0_rule": "majority_vote",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "B",
+"patient_id": "001",
+"qid": "hancock_001_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": false}}",
+"single_scc_option": false
+},
+"m20_k8_majority_vote_max_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "majority_vote",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "B",
+"patient_id": "001",
+"qid": "hancock_001_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": false}}",
+"single_scc_option": false
+},
+"m20_k8_majority_vote_max_prob0.7": {
+"config": {
+"magnification": 20,
+"q0_rule": "majority_vote",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "B",
+"patient_id": "001",
+"qid": "hancock_001_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": false}}",
+"single_scc_option": false
+},
+"m20_k8_majority_vote_top3_mean_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "majority_vote",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "B",
+"patient_id": "001",
+"qid": "hancock_001_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": false}}",
+"single_scc_option": false
+},
+"m20_k8_mean_logit_frac_argmax_present0.25": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_logit",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "B",
+"patient_id": "001",
+"qid": "hancock_001_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": false}}",
+"single_scc_option": false
+},
+"m20_k8_mean_logit_max_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_logit",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "B",
+"patient_id": "001",
+"qid": "hancock_001_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": false}}",
+"single_scc_option": false
+},
+"m20_k8_mean_logit_max_prob0.7": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_logit",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "B",
+"patient_id": "001",
+"qid": "hancock_001_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": false}}",
+"single_scc_option": false
+},
+"m20_k8_mean_logit_top3_mean_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_logit",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "B",
+"patient_id": "001",
+"qid": "hancock_001_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": false}}",
+"single_scc_option": false
+},
+"m20_k8_mean_prob_frac_argmax_present0.25": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_prob",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "B",
+"patient_id": "001",
+"qid": "hancock_001_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": false}}",
+"single_scc_option": false
+},
+"m20_k8_mean_prob_max_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_prob",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "B",
+"patient_id": "001",
+"qid": "hancock_001_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": false}}",
+"single_scc_option": false
+},
+"m20_k8_mean_prob_max_prob0.7": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_prob",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "B",
+"patient_id": "001",
+"qid": "hancock_001_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": false}}",
+"single_scc_option": false
+},
+"m20_k8_mean_prob_top3_mean_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_prob",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "B",
+"patient_id": "001",
+"qid": "hancock_001_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": false}}",
+"single_scc_option": false
+}
+},
+"raw": {
+"by_mag": {
+"10": {
+"asked": [
+"perineural"
+],
+"crops": [
+"C4_10x_896.png",
+"C5_10x_896.png",
+"D3_10x_896.png",
+"D4_10x_896.png",
+"D5_10x_896.png",
+"E2_10x_896.png",
+"E3_10x_896.png",
+"E4_10x_896.png"
+],
+"q1": {
+"perineural": [
+{
+"cached": false,
+"logits": {
+"other_tissue": 2.5026907028371514,
+"present": 3.5008542240175142,
+"structure_without_tumor": 3.3442918863470488,
+"tumor_only": 1.3574179027925672
+},
+"probs": {
+"other_tissue": 0.15744286743482747,
+"present": 0.42718884148783526,
+"structure_without_tumor": 0.36527987096126585,
+"tumor_only": 0.05008842011607136
+},
+"top": "present"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 3.8972916541869433,
+"present": 0.349314948875603,
+"structure_without_tumor": 0.31481458633032955,
+"tumor_only": 1.387043558778975
+},
+"probs": {
+"other_tissue": 0.878860017957732,
+"present": 0.0252960669776916,
+"structure_without_tumor": 0.024438226487111255,
+"tumor_only": 0.07140568857746508
+},
+"top": "other_tissue"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 3.8374485872655266,
+"present": 1.9895299666839819,
+"structure_without_tumor": 0.42138579019223393,
+"tumor_only": 2.092331057329837
+},
+"probs": {
+"other_tissue": 0.7325842423114325,
+"present": 0.11542947302153847,
+"structure_without_tumor": 0.024059153902322748,
+"tumor_only": 0.12792713076470627
+},
+"top": "other_tissue"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 1.3990560411844277,
+"present": 3.2123777396904076,
+"structure_without_tumor": 3.3834042181613575,
+"tumor_only": 0.044634106435424474
+},
+"probs": {
+"other_tissue": 0.06819803549130873,
+"present": 0.41810703227755064,
+"structure_without_tumor": 0.4960932615153433,
+"tumor_only": 0.017601670715797386
+},
+"top": "structure_without_tumor"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 1.4981637894012803,
+"present": 3.0272592918431336,
+"structure_without_tumor": 1.5236397697710853,
+"tumor_only": 0.1399498069256429
+},
+"probs": {
+"other_tissue": 0.14499216417904107,
+"present": 0.6689940747798306,
+"structure_without_tumor": 0.14873343564037886,
+"tumor_only": 0.03728032540074941
+},
+"top": "present"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 1.1387384616576708,
+"present": 1.9599007344186743,
+"structure_without_tumor": 2.5863551250907855,
+"tumor_only": 0.5516476959972201
+},
+"probs": {
+"other_tissue": 0.12373100262886622,
+"present": 0.2812579298983072,
+"structure_without_tumor": 0.5262237691913377,
+"tumor_only": 0.06878729828148875
+},
+"top": "structure_without_tumor"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 1.8310080665950814,
+"present": 2.96658438244965,
+"structure_without_tumor": 0.10267258302405971,
+"tumor_only": 1.0925238783671782
+},
+"probs": {
+"other_tissue": 0.20971463161498244,
+"present": 0.6528347440586126,
+"structure_without_tumor": 0.03724107154160397,
+"tumor_only": 0.10020955278480098
+},
+"top": "present"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 1.8976103006369054,
+"present": 1.2422924782212066,
+"structure_without_tumor": 1.772852764895723,
+"tumor_only": 3.816970814285923
+},
+"probs": {
+"other_tissue": 0.10847650775825599,
+"present": 0.05632935535514853,
+"structure_without_tumor": 0.09575339606166836,
+"tumor_only": 0.7394407408249272
+},
+"top": "tumor_only"
+}
+]
+}
+},
+"20": {
+"asked": [
+"perineural"
+],
+"crops": [
+"C4_20x_896.png",
+"C5_20x_896.png",
+"D3_20x_896.png",
+"D4_20x_896.png",
+"D5_20x_896.png",
+"E2_20x_896.png",
+"E3_20x_896.png",
+"E4_20x_896.png"
+],
+"q1": {
+"perineural": [
+{
+"cached": false,
+"logits": {
+"other_tissue": 0.7712970239697113,
+"present": 2.933690484386115,
+"structure_without_tumor": 3.0986592232381835,
+"tumor_only": 2.378741882964485
+},
+"probs": {
+"other_tissue": 0.04010776588709124,
+"present": 0.3486133536968504,
+"structure_without_tumor": 0.41113933755241683,
+"tumor_only": 0.20013954286364144
+},
+"top": "structure_without_tumor"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 1.6281043069424812,
+"present": 1.0435069229308918,
+"structure_without_tumor": 0.6312535185368966,
+"tumor_only": 0.5761859760395274
+},
+"probs": {
+"other_tissue": 0.4394373777010582,
+"present": 0.24491172454529414,
+"structure_without_tumor": 0.16216988088853698,
+"tumor_only": 0.1534810168651107
+},
+"top": "other_tissue"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 0.18659711996299744,
+"present": 0.903653437116947,
+"structure_without_tumor": 3.0606252587214264,
+"tumor_only": 0.6714525622995234
+},
+"probs": {
+"other_tissue": 0.04468167319128652,
+"present": 0.09152569375986755,
+"structure_without_tumor": 0.7912322660135132,
+"tumor_only": 0.07256036703533275
+},
+"top": "structure_without_tumor"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 2.513184458803204,
+"present": 0.6092591648852327,
+"structure_without_tumor": 0.7941353794417011,
+"tumor_only": 0.0989611207819653
+},
+"probs": {
+"other_tissue": 0.7053897668755736,
+"present": 0.10509085029314254,
+"structure_without_tumor": 0.12643159760133735,
+"tumor_only": 0.06308778522994637
+},
+"top": "other_tissue"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 1.822710145873436,
+"present": 2.2401644134619483,
+"structure_without_tumor": 0.6866956166443596,
+"tumor_only": 1.8137544282528417
+},
+"probs": {
+"other_tissue": 0.2610780346956112,
+"present": 0.39634046966062797,
+"structure_without_tumor": 0.08383116342305134,
+"tumor_only": 0.25875033222070953
+},
+"top": "present"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 0.5419376219473852,
+"present": 0.6803775239215806,
+"structure_without_tumor": 1.841047635140874,
+"tumor_only": 0.910014206767929
+},
+"probs": {
+"other_tissue": 0.13775118180870963,
+"present": 0.1582045679343979,
+"structure_without_tumor": 0.5050003087004954,
+"tumor_only": 0.19904394155639715
+},
+"top": "structure_without_tumor"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 3.0538310440678025,
+"present": 0.23945094582146084,
+"structure_without_tumor": 1.7759927377696476,
+"tumor_only": 3.248958542880925
+},
+"probs": {
+"other_tissue": 0.3915355044373268,
+"present": 0.023469368464302778,
+"structure_without_tumor": 0.1090970543833725,
+"tumor_only": 0.47589807271499784
+},
+"top": "tumor_only"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 0.2407555723640664,
+"present": 0.18865181140016385,
+"structure_without_tumor": 1.7504809946108457,
+"tumor_only": 1.4568041239264085
+},
+"probs": {
+"other_tissue": 0.10153780798401812,
+"present": 0.09638277090710325,
+"structure_without_tumor": 0.45950813415393915,
+"tumor_only": 0.3425712869549395
+},
+"top": "structure_without_tumor"
+}
+]
+}
+}
+},
+"qid": "hancock_001_q01"
+}
+},
+"hancock_002_q00": {
+"preds": {
+"frozen": {
+"config": {
+"q0_magnification": 10,
+"q0_rule": "mean_prob",
+"q1_magnification": 20,
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "002",
+"qid": "hancock_002_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 0.3235214381485013, \"B\": 0.2603421654380309, \"C\": 0.28485381908172624, \"D\": 0.1312825773317415}}",
+"single_scc_option": false
+},
+"m10_k8_majority_vote_frac_argmax_present0.25": {
+"config": {
+"magnification": 10,
+"q0_rule": "majority_vote",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "002",
+"qid": "hancock_002_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 5.0003235214381485, \"B\": 0.0002603421654380309, \"C\": 2.000284853819082, \"D\": 1.0001312825773316}}",
+"single_scc_option": false
+},
+"m10_k8_majority_vote_max_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "majority_vote",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "002",
+"qid": "hancock_002_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 5.0003235214381485, \"B\": 0.0002603421654380309, \"C\": 2.000284853819082, \"D\": 1.0001312825773316}}",
+"single_scc_option": false
+},
+"m10_k8_majority_vote_max_prob0.7": {
+"config": {
+"magnification": 10,
+"q0_rule": "majority_vote",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "002",
+"qid": "hancock_002_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 5.0003235214381485, \"B\": 0.0002603421654380309, \"C\": 2.000284853819082, \"D\": 1.0001312825773316}}",
+"single_scc_option": false
+},
+"m10_k8_majority_vote_top3_mean_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "majority_vote",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "002",
+"qid": "hancock_002_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 5.0003235214381485, \"B\": 0.0002603421654380309, \"C\": 2.000284853819082, \"D\": 1.0001312825773316}}",
+"single_scc_option": false
+},
+"m10_k8_mean_logit_frac_argmax_present0.25": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_logit",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "002",
+"qid": "hancock_002_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 2.102369135759421, \"B\": 1.9073022548736485, \"C\": 1.8919719095213359, \"D\": 1.0451268878654771}}",
+"single_scc_option": false
+},
+"m10_k8_mean_logit_max_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_logit",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "002",
+"qid": "hancock_002_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 2.102369135759421, \"B\": 1.9073022548736485, \"C\": 1.8919719095213359, \"D\": 1.0451268878654771}}",
+"single_scc_option": false
+},
+"m10_k8_mean_logit_max_prob0.7": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_logit",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "002",
+"qid": "hancock_002_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 2.102369135759421, \"B\": 1.9073022548736485, \"C\": 1.8919719095213359, \"D\": 1.0451268878654771}}",
+"single_scc_option": false
+},
+"m10_k8_mean_logit_top3_mean_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_logit",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "002",
+"qid": "hancock_002_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 2.102369135759421, \"B\": 1.9073022548736485, \"C\": 1.8919719095213359, \"D\": 1.0451268878654771}}",
+"single_scc_option": false
+},
+"m10_k8_mean_prob_frac_argmax_present0.25": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_prob",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "002",
+"qid": "hancock_002_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 0.3235214381485013, \"B\": 0.2603421654380309, \"C\": 0.28485381908172624, \"D\": 0.1312825773317415}}",
+"single_scc_option": false
+},
+"m10_k8_mean_prob_max_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_prob",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "002",
+"qid": "hancock_002_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 0.3235214381485013, \"B\": 0.2603421654380309, \"C\": 0.28485381908172624, \"D\": 0.1312825773317415}}",
+"single_scc_option": false
+},
+"m10_k8_mean_prob_max_prob0.7": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_prob",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "002",
+"qid": "hancock_002_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 0.3235214381485013, \"B\": 0.2603421654380309, \"C\": 0.28485381908172624, \"D\": 0.1312825773317415}}",
+"single_scc_option": false
+},
+"m10_k8_mean_prob_top3_mean_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_prob",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "002",
+"qid": "hancock_002_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 0.3235214381485013, \"B\": 0.2603421654380309, \"C\": 0.28485381908172624, \"D\": 0.1312825773317415}}",
+"single_scc_option": false
+},
+"m20_k8_majority_vote_frac_argmax_present0.25": {
+"config": {
+"magnification": 20,
+"q0_rule": "majority_vote",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "002",
+"qid": "hancock_002_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 3.00036635039467, \"B\": 2.0002738878708883, \"C\": 2.0002224995892823, \"D\": 1.0001372621451594}}",
+"single_scc_option": false
+},
+"m20_k8_majority_vote_max_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "majority_vote",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "002",
+"qid": "hancock_002_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 3.00036635039467, \"B\": 2.0002738878708883, \"C\": 2.0002224995892823, \"D\": 1.0001372621451594}}",
+"single_scc_option": false
+},
+"m20_k8_majority_vote_max_prob0.7": {
+"config": {
+"magnification": 20,
+"q0_rule": "majority_vote",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "002",
+"qid": "hancock_002_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 3.00036635039467, \"B\": 2.0002738878708883, \"C\": 2.0002224995892823, \"D\": 1.0001372621451594}}",
+"single_scc_option": false
+},
+"m20_k8_majority_vote_top3_mean_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "majority_vote",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "002",
+"qid": "hancock_002_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 3.00036635039467, \"B\": 2.0002738878708883, \"C\": 2.0002224995892823, \"D\": 1.0001372621451594}}",
+"single_scc_option": false
+},
+"m20_k8_mean_logit_frac_argmax_present0.25": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_logit",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "002",
+"qid": "hancock_002_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 2.5999159574458575, \"B\": 2.1381687008243024, \"C\": 1.956968632755794, \"D\": 1.5895680540542636}}",
+"single_scc_option": false
+},
+"m20_k8_mean_logit_max_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_logit",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "002",
+"qid": "hancock_002_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 2.5999159574458575, \"B\": 2.1381687008243024, \"C\": 1.956968632755794, \"D\": 1.5895680540542636}}",
+"single_scc_option": false
+},
+"m20_k8_mean_logit_max_prob0.7": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_logit",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "002",
+"qid": "hancock_002_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 2.5999159574458575, \"B\": 2.1381687008243024, \"C\": 1.956968632755794, \"D\": 1.5895680540542636}}",
+"single_scc_option": false
+},
+"m20_k8_mean_logit_top3_mean_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_logit",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "002",
+"qid": "hancock_002_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 2.5999159574458575, \"B\": 2.1381687008243024, \"C\": 1.956968632755794, \"D\": 1.5895680540542636}}",
+"single_scc_option": false
+},
+"m20_k8_mean_prob_frac_argmax_present0.25": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_prob",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "002",
+"qid": "hancock_002_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 0.3663503946696618, \"B\": 0.2738878708884583, \"C\": 0.2224995892824981, \"D\": 0.1372621451593818}}",
+"single_scc_option": false
+},
+"m20_k8_mean_prob_max_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_prob",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "002",
+"qid": "hancock_002_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 0.3663503946696618, \"B\": 0.2738878708884583, \"C\": 0.2224995892824981, \"D\": 0.1372621451593818}}",
+"single_scc_option": false
+},
+"m20_k8_mean_prob_max_prob0.7": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_prob",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "002",
+"qid": "hancock_002_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 0.3663503946696618, \"B\": 0.2738878708884583, \"C\": 0.2224995892824981, \"D\": 0.1372621451593818}}",
+"single_scc_option": false
+},
+"m20_k8_mean_prob_top3_mean_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_prob",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "002",
+"qid": "hancock_002_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 0.3663503946696618, \"B\": 0.2738878708884583, \"C\": 0.2224995892824981, \"D\": 0.1372621451593818}}",
+"single_scc_option": false
+}
+},
+"raw": {
+"by_mag": {
+"10": {
+"classes": {
+"A": [
+"adenocarcinoma"
+],
+"B": [
+"basaloid squamous cell carcinoma",
+"basaloid squamous carcinoma",
+"basaloid carcinoma"
+],
+"C": [
+"keratinizing squamous cell carcinoma",
+"squamous cell carcinoma with keratinization",
+"keratinizing squamous carcinoma with keratin pearls"
+],
+"D": [
+"lymphoma"
+]
+},
+"crops": [
+"C4_10x_896.png",
+"C5_10x_896.png",
+"D3_10x_896.png",
+"D4_10x_896.png",
+"D5_10x_896.png",
+"D6_10x_896.png",
+"E3_10x_896.png",
+"E4_10x_896.png"
+],
+"q0": [
+{
+"cached": false,
+"logits": {
+"A": 0.353532812209893,
+"B": 1.1526671142975755,
+"C": 0.5697434288110392,
+"D": 2.118821031977
+},
+"probs": {
+"A": 0.09700981621549407,
+"B": 0.21571249374327262,
+"C": 0.12042447441417521,
+"D": 0.5668532156270581
+},
+"top": "D"
+},
+{
+"cached": false,
+"logits": {
+"A": 2.9082085435514773,
+"B": 2.736649914780254,
+"C": 2.191768061624054,
+"D": 0.14858604363119862
+},
+"probs": {
+"A": 0.41768398948952135,
+"B": 0.3518364763486646,
+"C": 0.20403359439126045,
+"D": 0.02644593977055353
+},
+"top": "A"
+},
+{
+"cached": false,
+"logits": {
+"A": 2.9745382651411454,
+"B": 0.5768158779630588,
+"C": 2.8867360882005744,
+"D": 0.5525739522322388
+},
+"probs": {
+"A": 0.47718711979623457,
+"B": 0.043388147792660946,
+"C": 0.437075750296115,
+"D": 0.042348982114989595
+},
+"top": "A"
+},
+{
+"cached": false,
+"logits": {
+"A": 2.3080567305121855,
+"B": 2.10703910035128,
+"C": 1.1611743665441494,
+"D": 0.2146871217898799
+},
+"probs": {
+"A": 0.44271401511928804,
+"B": 0.36209491274134037,
+"C": 0.14061724623387384,
+"D": 0.05457382590549765
+},
+"top": "A"
+},
+{
+"cached": false,
+"logits": {
+"A": 0.11021710099083787,
+"B": 2.789076971356688,
+"C": 3.2812177706490617,
+"D": 0.9398542010697246
+},
+"probs": {
+"A": 0.02398525565231647,
+"B": 0.3494285703498494,
+"C": 0.5716002957123993,
+"D": 0.05498587828543481
+},
+"top": "C"
+},
+{
+"cached": false,
+"logits": {
+"A": 1.7208145690449816,
+"B": 0.13310838539054307,
+"C": 3.879913084501808,
+"D": 2.4547754797205616
+},
+"probs": {
+"A": 0.08367476600793801,
+"B": 0.017102613139340875,
+"C": 0.7249016323346531,
+"D": 0.17432098851806813
+},
+"top": "C"
+},
+{
+"cached": false,
+"logits": {
+"A": 3.107442564215813,
+"B": 2.8596927439983335,
+"C": 0.14432836439182545,
+"D": 1.5286718326015372
+},
+"probs": {
+"A": 0.4905708735501248,
+"B": 0.38291764532826883,
+"C": 0.025341808993595887,
+"D": 0.10116967212801067
+},
+"top": "A"
+},
+{
+"cached": false,
+"logits": {
+"A": 3.336142500409037,
+"B": 2.9033679308514553,
+"C": 1.0208941114481753,
+"D": 0.4030454399016762
+},
+"probs": {
+"A": 0.5553456693570935,
+"B": 0.3602564640608495,
+"C": 0.054835750277737245,
+"D": 0.029562116304319607
+},
+"top": "A"
+}
+]
+},
+"20": {
+"classes": {
+"A": [
+"adenocarcinoma"
+],
+"B": [
+"basaloid squamous cell carcinoma",
+"basaloid squamous carcinoma",
+"basaloid carcinoma"
+],
+"C": [
+"keratinizing squamous cell carcinoma",
+"squamous cell carcinoma with keratinization",
+"keratinizing squamous carcinoma with keratin pearls"
+],
+"D": [
+"lymphoma"
+]
+},
+"crops": [
+"C4_20x_896.png",
+"C5_20x_896.png",
+"D3_20x_896.png",
+"D4_20x_896.png",
+"D5_20x_896.png",
+"D6_20x_896.png",
+"E3_20x_896.png",
+"E4_20x_896.png"
+],
+"q0": [
+{
+"cached": false,
+"logits": {
+"A": 1.0608523524315567,
+"B": 3.6889583879088397,
+"C": 1.6675227682306033,
+"D": 0.893922620649494
+},
+"probs": {
+"A": 0.057051277994878594,
+"B": 0.7900186184542567,
+"C": 0.10464994184357543,
+"D": 0.048280161707289236
+},
+"top": "B"
+},
+{
+"cached": false,
+"logits": {
+"A": 3.425510849089077,
+"B": 1.3596013402701224,
+"C": 3.3771113978094696,
+"D": 2.723422451223281
+},
+"probs": {
+"A": 0.38834869239449205,
+"B": 0.04920494462522163,
+"C": 0.370000433219244,
+"D": 0.19244592976104238
+},
+"top": "A"
+},
+{
+"cached": false,
+"logits": {
+"A": 3.8587872897855813,
+"B": 0.8099315649230221,
+"C": 1.2558143887409203,
+"D": 1.546432110454566
+},
+"probs": {
+"A": 0.8193403696548551,
+"B": 0.03884750542861179,
+"C": 0.060674692780534556,
+"D": 0.08113743213599854
+},
+"top": "A"
+},
+{
+"cached": false,
+"logits": {
+"A": 1.2107709175807784,
+"B": 2.2596911346728286,
+"C": 2.7260112003094674,
+"D": 1.2849920561904942
+},
+"probs": {
+"A": 0.1054615755071578,
+"B": 0.3010471480324948,
+"C": 0.4799044185731749,
+"D": 0.11358685788717242
+},
+"top": "C"
+},
+{
+"cached": false,
+"logits": {
+"A": 3.762395606183744,
+"B": 1.8178182731758519,
+"C": 3.894834750582859,
+"D": 2.046330097098952
+},
+"probs": {
+"A": 0.40577346124951347,
+"B": 0.05804494902830922,
+"C": 0.46323485470122344,
+"D": 0.07294673502095396
+},
+"top": "C"
+},
+{
+"cached": false,
+"logits": {
+"A": 1.863064161721716,
+"B": 3.3638891794615495,
+"C": 2.4619115866369956,
+"D": 0.46408322239418165
+},
+"probs": {
+"A": 0.13241075977996264,
+"B": 0.5939136421223431,
+"C": 0.24099021532047193,
+"D": 0.03268538277722228
+},
+"top": "B"
+},
+{
+"cached": false,
+"logits": {
+"A": 1.9802383172654103,
+"B": 2.019545198651862,
+"C": 0.1942992326199551,
+"D": 2.7767760024533272
+},
+"probs": {
+"A": 0.2259591901717575,
+"B": 0.23501780797543026,
+"C": 0.037879699065132874,
+"D": 0.5011433027876794
+},
+"top": "D"
+},
+{
+"cached": false,
+"logits": {
+"A": 3.6377081655089953,
+"B": 1.785914527530344,
+"C": 0.07824373711608273,
+"D": 0.9805858719698114
+},
+"probs": {
+"A": 0.7964578306046773,
+"B": 0.12500835144099856,
+"C": 0.022662458756627844,
+"D": 0.055871359197696126
+},
+"top": "A"
+}
+]
+}
+},
+"qid": "hancock_002_q00"
+}
+},
+"hancock_002_q01": {
+"preds": {
+"frozen": {
+"config": {
+"q0_magnification": 10,
+"q0_rule": "mean_prob",
+"q1_magnification": 20,
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "002",
+"qid": "hancock_002_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": true, \"lymphovascular\": true}}",
+"single_scc_option": false
+},
+"m10_k8_majority_vote_frac_argmax_present0.25": {
+"config": {
+"magnification": 10,
+"q0_rule": "majority_vote",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "002",
+"qid": "hancock_002_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": true, \"lymphovascular\": true}}",
+"single_scc_option": false
+},
+"m10_k8_majority_vote_max_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "majority_vote",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "002",
+"qid": "hancock_002_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": false, \"lymphovascular\": false}}",
+"single_scc_option": false
+},
+"m10_k8_majority_vote_max_prob0.7": {
+"config": {
+"magnification": 10,
+"q0_rule": "majority_vote",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "002",
+"qid": "hancock_002_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": false, \"lymphovascular\": false}}",
+"single_scc_option": false
+},
+"m10_k8_majority_vote_top3_mean_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "majority_vote",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "002",
+"qid": "hancock_002_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": false, \"lymphovascular\": false}}",
+"single_scc_option": false
+},
+"m10_k8_mean_logit_frac_argmax_present0.25": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_logit",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "002",
+"qid": "hancock_002_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": true, \"lymphovascular\": true}}",
+"single_scc_option": false
+},
+"m10_k8_mean_logit_max_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_logit",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "002",
+"qid": "hancock_002_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": false, \"lymphovascular\": false}}",
+"single_scc_option": false
+},
+"m10_k8_mean_logit_max_prob0.7": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_logit",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "002",
+"qid": "hancock_002_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": false, \"lymphovascular\": false}}",
+"single_scc_option": false
+},
+"m10_k8_mean_logit_top3_mean_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_logit",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "002",
+"qid": "hancock_002_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": false, \"lymphovascular\": false}}",
+"single_scc_option": false
+},
+"m10_k8_mean_prob_frac_argmax_present0.25": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_prob",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "002",
+"qid": "hancock_002_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": true, \"lymphovascular\": true}}",
+"single_scc_option": false
+},
+"m10_k8_mean_prob_max_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_prob",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "002",
+"qid": "hancock_002_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": false, \"lymphovascular\": false}}",
+"single_scc_option": false
+},
+"m10_k8_mean_prob_max_prob0.7": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_prob",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "002",
+"qid": "hancock_002_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": false, \"lymphovascular\": false}}",
+"single_scc_option": false
+},
+"m10_k8_mean_prob_top3_mean_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_prob",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "002",
+"qid": "hancock_002_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": false, \"lymphovascular\": false}}",
+"single_scc_option": false
+},
+"m20_k8_majority_vote_frac_argmax_present0.25": {
+"config": {
+"magnification": 20,
+"q0_rule": "majority_vote",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "002",
+"qid": "hancock_002_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": true, \"lymphovascular\": true}}",
+"single_scc_option": false
+},
+"m20_k8_majority_vote_max_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "majority_vote",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "002",
+"qid": "hancock_002_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": true, \"lymphovascular\": true}}",
+"single_scc_option": false
+},
+"m20_k8_majority_vote_max_prob0.7": {
+"config": {
+"magnification": 20,
+"q0_rule": "majority_vote",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "002",
+"qid": "hancock_002_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": false, \"lymphovascular\": false}}",
+"single_scc_option": false
+},
+"m20_k8_majority_vote_top3_mean_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "majority_vote",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "002",
+"qid": "hancock_002_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": true, \"lymphovascular\": true}}",
+"single_scc_option": false
+},
+"m20_k8_mean_logit_frac_argmax_present0.25": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_logit",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "002",
+"qid": "hancock_002_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": true, \"lymphovascular\": true}}",
+"single_scc_option": false
+},
+"m20_k8_mean_logit_max_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_logit",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "002",
+"qid": "hancock_002_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": true, \"lymphovascular\": true}}",
+"single_scc_option": false
+},
+"m20_k8_mean_logit_max_prob0.7": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_logit",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "002",
+"qid": "hancock_002_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": false, \"lymphovascular\": false}}",
+"single_scc_option": false
+},
+"m20_k8_mean_logit_top3_mean_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_logit",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "002",
+"qid": "hancock_002_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": true, \"lymphovascular\": true}}",
+"single_scc_option": false
+},
+"m20_k8_mean_prob_frac_argmax_present0.25": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_prob",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "002",
+"qid": "hancock_002_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": true, \"lymphovascular\": true}}",
+"single_scc_option": false
+},
+"m20_k8_mean_prob_max_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_prob",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "002",
+"qid": "hancock_002_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": true, \"lymphovascular\": true}}",
+"single_scc_option": false
+},
+"m20_k8_mean_prob_max_prob0.7": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_prob",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "002",
+"qid": "hancock_002_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": false, \"lymphovascular\": false}}",
+"single_scc_option": false
+},
+"m20_k8_mean_prob_top3_mean_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_prob",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "002",
+"qid": "hancock_002_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": true, \"lymphovascular\": true}}",
+"single_scc_option": false
+}
+},
+"raw": {
+"by_mag": {
+"10": {
+"asked": [
+"vascular",
+"lymphovascular"
+],
+"crops": [
+"C4_10x_896.png",
+"C5_10x_896.png",
+"D3_10x_896.png",
+"D4_10x_896.png",
+"D5_10x_896.png",
+"D6_10x_896.png",
+"E3_10x_896.png",
+"E4_10x_896.png"
+],
+"q1": {
+"lymphovascular": [
+{
+"cached": false,
+"logits": {
+"other_tissue": 3.3666784385847115,
+"present": 1.0469911722535594,
+"structure_without_tumor": 0.9012699664396028,
+"tumor_only": 0.0015828610410011435
+},
+"probs": {
+"other_tissue": 0.8211278410473289,
+"present": 0.08072041722460714,
+"structure_without_tumor": 0.06977462039601637,
+"tumor_only": 0.028377121332047627
+},
+"top": "other_tissue"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 1.9464880196146976,
+"present": 3.0290290730612917,
+"structure_without_tumor": 3.344023427010979,
+"tumor_only": 3.765780911790187
+},
+"probs": {
+"other_tissue": 0.07059711225409439,
+"present": 0.20841479365599042,
+"structure_without_tumor": 0.2855806991407545,
+"tumor_only": 0.43540739494916053
+},
+"top": "tumor_only"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 3.804884422116543,
+"present": 0.3380382262491123,
+"structure_without_tumor": 1.6938811358142576,
+"tumor_only": 3.773109422511424
+},
+"probs": {
+"other_tissue": 0.47146321897987054,
+"present": 0.014716876472717046,
+"structure_without_tumor": 0.05710192359094482,
+"tumor_only": 0.45671798095646765
+},
+"top": "other_tissue"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 3.67466519323976,
+"present": 2.5468057719949346,
+"structure_without_tumor": 1.5622507072836582,
+"tumor_only": 1.7486761658594707
+},
+"probs": {
+"other_tissue": 0.6287715998305823,
+"present": 0.20354938492114236,
+"structure_without_tumor": 0.0760471534842636,
+"tumor_only": 0.09163186176401177
+},
+"top": "other_tissue"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 0.4913072878901534,
+"present": 2.746212884558015,
+"structure_without_tumor": 2.576659117737956,
+"tumor_only": 1.8153256067827706
+},
+"probs": {
+"other_tissue": 0.0447621374539967,
+"present": 0.42677981847422275,
+"structure_without_tumor": 0.3602198234585115,
+"tumor_only": 0.16823822061326907
+},
+"top": "present"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 2.564823541928741,
+"present": 1.7347944816824485,
+"structure_without_tumor": 2.1394087159281203,
+"tumor_only": 3.804943311509091
+},
+"probs": {
+"other_tissue": 0.1803243544597926,
+"present": 0.07862802108572502,
+"structure_without_tumor": 0.11784172051868824,
+"tumor_only": 0.6232059039357941
+},
+"top": "tumor_only"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 1.1050975981412887,
+"present": 3.420774902151519,
+"structure_without_tumor": 2.212907923037286,
+"tumor_only": 3.0728132172115576
+},
+"probs": {
+"other_tissue": 0.04691791759873205,
+"present": 0.4753621548795467,
+"structure_without_tumor": 0.14205438336733078,
+"tumor_only": 0.33566554415439054
+},
+"top": "present"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 3.0767912314409753,
+"present": 2.177584777926491,
+"structure_without_tumor": 3.717457277623253,
+"tumor_only": 0.44327786226736676
+},
+"probs": {
+"other_tissue": 0.29616795404623286,
+"present": 0.12050849546266468,
+"structure_without_tumor": 0.5620510892536096,
+"tumor_only": 0.021272461237492782
+},
+"top": "structure_without_tumor"
+}
+],
+"vascular": [
+{
+"cached": false,
+"logits": {
+"other_tissue": 3.3666784385847115,
+"present": 1.0469911722535594,
+"structure_without_tumor": 0.9012699664396028,
+"tumor_only": 0.0015828610410011435
+},
+"probs": {
+"other_tissue": 0.8211278410473289,
+"present": 0.08072041722460714,
+"structure_without_tumor": 0.06977462039601637,
+"tumor_only": 0.028377121332047627
+},
+"top": "other_tissue"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 1.9464880196146976,
+"present": 3.0290290730612917,
+"structure_without_tumor": 3.344023427010979,
+"tumor_only": 3.765780911790187
+},
+"probs": {
+"other_tissue": 0.07059711225409439,
+"present": 0.20841479365599042,
+"structure_without_tumor": 0.2855806991407545,
+"tumor_only": 0.43540739494916053
+},
+"top": "tumor_only"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 3.804884422116543,
+"present": 0.3380382262491123,
+"structure_without_tumor": 1.6938811358142576,
+"tumor_only": 3.773109422511424
+},
+"probs": {
+"other_tissue": 0.47146321897987054,
+"present": 0.014716876472717046,
+"structure_without_tumor": 0.05710192359094482,
+"tumor_only": 0.45671798095646765
+},
+"top": "other_tissue"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 3.67466519323976,
+"present": 2.5468057719949346,
+"structure_without_tumor": 1.5622507072836582,
+"tumor_only": 1.7486761658594707
+},
+"probs": {
+"other_tissue": 0.6287715998305823,
+"present": 0.20354938492114236,
+"structure_without_tumor": 0.0760471534842636,
+"tumor_only": 0.09163186176401177
+},
+"top": "other_tissue"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 0.4913072878901534,
+"present": 2.746212884558015,
+"structure_without_tumor": 2.576659117737956,
+"tumor_only": 1.8153256067827706
+},
+"probs": {
+"other_tissue": 0.0447621374539967,
+"present": 0.42677981847422275,
+"structure_without_tumor": 0.3602198234585115,
+"tumor_only": 0.16823822061326907
+},
+"top": "present"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 2.564823541928741,
+"present": 1.7347944816824485,
+"structure_without_tumor": 2.1394087159281203,
+"tumor_only": 3.804943311509091
+},
+"probs": {
+"other_tissue": 0.1803243544597926,
+"present": 0.07862802108572502,
+"structure_without_tumor": 0.11784172051868824,
+"tumor_only": 0.6232059039357941
+},
+"top": "tumor_only"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 1.1050975981412887,
+"present": 3.420774902151519,
+"structure_without_tumor": 2.212907923037286,
+"tumor_only": 3.0728132172115576
+},
+"probs": {
+"other_tissue": 0.04691791759873205,
+"present": 0.4753621548795467,
+"structure_without_tumor": 0.14205438336733078,
+"tumor_only": 0.33566554415439054
+},
+"top": "present"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 3.0767912314409753,
+"present": 2.177584777926491,
+"structure_without_tumor": 3.717457277623253,
+"tumor_only": 0.44327786226736676
+},
+"probs": {
+"other_tissue": 0.29616795404623286,
+"present": 0.12050849546266468,
+"structure_without_tumor": 0.5620510892536096,
+"tumor_only": 0.021272461237492782
+},
+"top": "structure_without_tumor"
+}
+]
+}
+},
+"20": {
+"asked": [
+"vascular",
+"lymphovascular"
+],
+"crops": [
+"C4_20x_896.png",
+"C5_20x_896.png",
+"D3_20x_896.png",
+"D4_20x_896.png",
+"D5_20x_896.png",
+"D6_20x_896.png",
+"E3_20x_896.png",
+"E4_20x_896.png"
+],
+"q1": {
+"lymphovascular": [
+{
+"cached": false,
+"logits": {
+"other_tissue": 1.0208430898692065,
+"present": 0.053206685376565775,
+"structure_without_tumor": 0.5533635946132895,
+"tumor_only": 1.9814985979496598
+},
+"probs": {
+"other_tissue": 0.21645168307300997,
+"present": 0.08224733148519758,
+"structure_without_tumor": 0.13562420389880353,
+"tumor_only": 0.565676781542989
+},
+"top": "tumor_only"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 2.8581427847232095,
+"present": 1.6456569222007347,
+"structure_without_tumor": 3.119436926808174,
+"tumor_only": 1.1865618936158355
+},
+"probs": {
+"other_tissue": 0.35919331084767764,
+"present": 0.10684453685699548,
+"structure_without_tumor": 0.4664518763319895,
+"tumor_only": 0.06751027596333743
+},
+"top": "structure_without_tumor"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 2.0691953938719867,
+"present": 3.144997545778605,
+"structure_without_tumor": 1.3597319936592576,
+"tumor_only": 0.7586229299678164
+},
+"probs": {
+"other_tissue": 0.2130416484977174,
+"present": 0.6247114301502583,
+"structure_without_tumor": 0.10479690921573541,
+"tumor_only": 0.05745001213628889
+},
+"top": "present"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 1.0086188917528922,
+"present": 2.1738060816410827,
+"structure_without_tumor": 3.9577267144755552,
+"tumor_only": 3.6476528434546496
+},
+"probs": {
+"other_tissue": 0.02681316579571003,
+"present": 0.08597703432079326,
+"structure_without_tumor": 0.5118342543431676,
+"tumor_only": 0.37537554554032904
+},
+"top": "structure_without_tumor"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 2.0494767456934895,
+"present": 2.686742942735132,
+"structure_without_tumor": 0.28962828455139905,
+"tumor_only": 0.1471357433280792
+},
+"probs": {
+"other_tissue": 0.31127501800305624,
+"present": 0.5887154857702024,
+"structure_without_tumor": 0.053561384099866535,
+"tumor_only": 0.04644811212687487
+},
+"top": "present"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 1.0942714866561585,
+"present": 1.9671729783518896,
+"structure_without_tumor": 0.2058460835126688,
+"tumor_only": 3.8243429556097364
+},
+"probs": {
+"other_tissue": 0.05224897270993425,
+"present": 0.1250760211063635,
+"structure_without_tumor": 0.021490152919082645,
+"tumor_only": 0.8011848532646196
+},
+"top": "tumor_only"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 1.2799063491765468,
+"present": 2.6076146726378604,
+"structure_without_tumor": 3.486891715937359,
+"tumor_only": 1.1719227535678598
+},
+"probs": {
+"other_tissue": 0.0677584452438347,
+"present": 0.2556111714963818,
+"structure_without_tumor": 0.6158075351640799,
+"tumor_only": 0.06082284809570372
+},
+"top": "structure_without_tumor"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 1.0133467324582774,
+"present": 2.9949645397045934,
+"structure_without_tumor": 1.758324012656451,
+"tumor_only": 0.17555810067403915
+},
+"probs": {
+"other_tissue": 0.09264809859286462,
+"present": 0.672112836102133,
+"structure_without_tumor": 0.1951533598521596,
+"tumor_only": 0.04008570545284277
+},
+"top": "present"
+}
+],
+"vascular": [
+{
+"cached": false,
+"logits": {
+"other_tissue": 1.0208430898692065,
+"present": 0.053206685376565775,
+"structure_without_tumor": 0.5533635946132895,
+"tumor_only": 1.9814985979496598
+},
+"probs": {
+"other_tissue": 0.21645168307300997,
+"present": 0.08224733148519758,
+"structure_without_tumor": 0.13562420389880353,
+"tumor_only": 0.565676781542989
+},
+"top": "tumor_only"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 2.8581427847232095,
+"present": 1.6456569222007347,
+"structure_without_tumor": 3.119436926808174,
+"tumor_only": 1.1865618936158355
+},
+"probs": {
+"other_tissue": 0.35919331084767764,
+"present": 0.10684453685699548,
+"structure_without_tumor": 0.4664518763319895,
+"tumor_only": 0.06751027596333743
+},
+"top": "structure_without_tumor"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 2.0691953938719867,
+"present": 3.144997545778605,
+"structure_without_tumor": 1.3597319936592576,
+"tumor_only": 0.7586229299678164
+},
+"probs": {
+"other_tissue": 0.2130416484977174,
+"present": 0.6247114301502583,
+"structure_without_tumor": 0.10479690921573541,
+"tumor_only": 0.05745001213628889
+},
+"top": "present"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 1.0086188917528922,
+"present": 2.1738060816410827,
+"structure_without_tumor": 3.9577267144755552,
+"tumor_only": 3.6476528434546496
+},
+"probs": {
+"other_tissue": 0.02681316579571003,
+"present": 0.08597703432079326,
+"structure_without_tumor": 0.5118342543431676,
+"tumor_only": 0.37537554554032904
+},
+"top": "structure_without_tumor"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 2.0494767456934895,
+"present": 2.686742942735132,
+"structure_without_tumor": 0.28962828455139905,
+"tumor_only": 0.1471357433280792
+},
+"probs": {
+"other_tissue": 0.31127501800305624,
+"present": 0.5887154857702024,
+"structure_without_tumor": 0.053561384099866535,
+"tumor_only": 0.04644811212687487
+},
+"top": "present"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 1.0942714866561585,
+"present": 1.9671729783518896,
+"structure_without_tumor": 0.2058460835126688,
+"tumor_only": 3.8243429556097364
+},
+"probs": {
+"other_tissue": 0.05224897270993425,
+"present": 0.1250760211063635,
+"structure_without_tumor": 0.021490152919082645,
+"tumor_only": 0.8011848532646196
+},
+"top": "tumor_only"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 1.2799063491765468,
+"present": 2.6076146726378604,
+"structure_without_tumor": 3.486891715937359,
+"tumor_only": 1.1719227535678598
+},
+"probs": {
+"other_tissue": 0.0677584452438347,
+"present": 0.2556111714963818,
+"structure_without_tumor": 0.6158075351640799,
+"tumor_only": 0.06082284809570372
+},
+"top": "structure_without_tumor"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 1.0133467324582774,
+"present": 2.9949645397045934,
+"structure_without_tumor": 1.758324012656451,
+"tumor_only": 0.17555810067403915
+},
+"probs": {
+"other_tissue": 0.09264809859286462,
+"present": 0.672112836102133,
+"structure_without_tumor": 0.1951533598521596,
+"tumor_only": 0.04008570545284277
+},
+"top": "present"
+}
+]
+}
+}
+},
+"qid": "hancock_002_q01"
+}
+},
+"hancock_003_q00": {
+"preds": {
+"frozen": {
+"config": {
+"q0_magnification": 10,
+"q0_rule": "mean_prob",
+"q1_magnification": 20,
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "B",
+"patient_id": "003",
+"qid": "hancock_003_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 0.366762578011329, \"B\": 0.3682852263678975, \"C\": 0.1322007960173751, \"D\": 0.13275139960339838}}",
+"single_scc_option": false
+},
+"m10_k8_majority_vote_frac_argmax_present0.25": {
+"config": {
+"magnification": 10,
+"q0_rule": "majority_vote",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "B",
+"patient_id": "003",
+"qid": "hancock_003_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 3.0003667625780115, \"B\": 4.000368285226368, \"C\": 0.0001322007960173751, \"D\": 1.0001327513996034}}",
+"single_scc_option": false
+},
+"m10_k8_majority_vote_max_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "majority_vote",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "B",
+"patient_id": "003",
+"qid": "hancock_003_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 3.0003667625780115, \"B\": 4.000368285226368, \"C\": 0.0001322007960173751, \"D\": 1.0001327513996034}}",
+"single_scc_option": false
+},
+"m10_k8_majority_vote_max_prob0.7": {
+"config": {
+"magnification": 10,
+"q0_rule": "majority_vote",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "B",
+"patient_id": "003",
+"qid": "hancock_003_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 3.0003667625780115, \"B\": 4.000368285226368, \"C\": 0.0001322007960173751, \"D\": 1.0001327513996034}}",
+"single_scc_option": false
+},
+"m10_k8_majority_vote_top3_mean_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "majority_vote",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "B",
+"patient_id": "003",
+"qid": "hancock_003_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 3.0003667625780115, \"B\": 4.000368285226368, \"C\": 0.0001322007960173751, \"D\": 1.0001327513996034}}",
+"single_scc_option": false
+},
+"m10_k8_mean_logit_frac_argmax_present0.25": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_logit",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "003",
+"qid": "hancock_003_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 2.0920746977373774, \"B\": 1.9847241034939351, \"C\": 1.2035814645040908, \"D\": 1.0921427364434442}}",
+"single_scc_option": false
+},
+"m10_k8_mean_logit_max_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_logit",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "003",
+"qid": "hancock_003_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 2.0920746977373774, \"B\": 1.9847241034939351, \"C\": 1.2035814645040908, \"D\": 1.0921427364434442}}",
+"single_scc_option": false
+},
+"m10_k8_mean_logit_max_prob0.7": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_logit",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "003",
+"qid": "hancock_003_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 2.0920746977373774, \"B\": 1.9847241034939351, \"C\": 1.2035814645040908, \"D\": 1.0921427364434442}}",
+"single_scc_option": false
+},
+"m10_k8_mean_logit_top3_mean_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_logit",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "003",
+"qid": "hancock_003_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 2.0920746977373774, \"B\": 1.9847241034939351, \"C\": 1.2035814645040908, \"D\": 1.0921427364434442}}",
+"single_scc_option": false
+},
+"m10_k8_mean_prob_frac_argmax_present0.25": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_prob",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "B",
+"patient_id": "003",
+"qid": "hancock_003_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 0.366762578011329, \"B\": 0.3682852263678975, \"C\": 0.1322007960173751, \"D\": 0.13275139960339838}}",
+"single_scc_option": false
+},
+"m10_k8_mean_prob_max_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_prob",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "B",
+"patient_id": "003",
+"qid": "hancock_003_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 0.366762578011329, \"B\": 0.3682852263678975, \"C\": 0.1322007960173751, \"D\": 0.13275139960339838}}",
+"single_scc_option": false
+},
+"m10_k8_mean_prob_max_prob0.7": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_prob",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "B",
+"patient_id": "003",
+"qid": "hancock_003_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 0.366762578011329, \"B\": 0.3682852263678975, \"C\": 0.1322007960173751, \"D\": 0.13275139960339838}}",
+"single_scc_option": false
+},
+"m10_k8_mean_prob_top3_mean_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_prob",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "B",
+"patient_id": "003",
+"qid": "hancock_003_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 0.366762578011329, \"B\": 0.3682852263678975, \"C\": 0.1322007960173751, \"D\": 0.13275139960339838}}",
+"single_scc_option": false
+},
+"m20_k8_majority_vote_frac_argmax_present0.25": {
+"config": {
+"magnification": 20,
+"q0_rule": "majority_vote",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "003",
+"qid": "hancock_003_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 2.0002388987747146, \"B\": 2.0002481344563448, \"C\": 2.000296025205363, \"D\": 2.0002169415635778}}",
+"single_scc_option": false
+},
+"m20_k8_majority_vote_max_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "majority_vote",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "003",
+"qid": "hancock_003_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 2.0002388987747146, \"B\": 2.0002481344563448, \"C\": 2.000296025205363, \"D\": 2.0002169415635778}}",
+"single_scc_option": false
+},
+"m20_k8_majority_vote_max_prob0.7": {
+"config": {
+"magnification": 20,
+"q0_rule": "majority_vote",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "003",
+"qid": "hancock_003_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 2.0002388987747146, \"B\": 2.0002481344563448, \"C\": 2.000296025205363, \"D\": 2.0002169415635778}}",
+"single_scc_option": false
+},
+"m20_k8_majority_vote_top3_mean_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "majority_vote",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "003",
+"qid": "hancock_003_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 2.0002388987747146, \"B\": 2.0002481344563448, \"C\": 2.000296025205363, \"D\": 2.0002169415635778}}",
+"single_scc_option": false
+},
+"m20_k8_mean_logit_frac_argmax_present0.25": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_logit",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "003",
+"qid": "hancock_003_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 2.4157637903549545, \"B\": 2.2038014056564217, \"C\": 2.6159074375574254, \"D\": 2.10795835304012}}",
+"single_scc_option": false
+},
+"m20_k8_mean_logit_max_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_logit",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "003",
+"qid": "hancock_003_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 2.4157637903549545, \"B\": 2.2038014056564217, \"C\": 2.6159074375574254, \"D\": 2.10795835304012}}",
+"single_scc_option": false
+},
+"m20_k8_mean_logit_max_prob0.7": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_logit",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "003",
+"qid": "hancock_003_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 2.4157637903549545, \"B\": 2.2038014056564217, \"C\": 2.6159074375574254, \"D\": 2.10795835304012}}",
+"single_scc_option": false
+},
+"m20_k8_mean_logit_top3_mean_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_logit",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "003",
+"qid": "hancock_003_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 2.4157637903549545, \"B\": 2.2038014056564217, \"C\": 2.6159074375574254, \"D\": 2.10795835304012}}",
+"single_scc_option": false
+},
+"m20_k8_mean_prob_frac_argmax_present0.25": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_prob",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "003",
+"qid": "hancock_003_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 0.23889877471451984, \"B\": 0.24813445634466236, \"C\": 0.2960252053631117, \"D\": 0.21694156357770605}}",
+"single_scc_option": false
+},
+"m20_k8_mean_prob_max_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_prob",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "003",
+"qid": "hancock_003_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 0.23889877471451984, \"B\": 0.24813445634466236, \"C\": 0.2960252053631117, \"D\": 0.21694156357770605}}",
+"single_scc_option": false
+},
+"m20_k8_mean_prob_max_prob0.7": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_prob",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "003",
+"qid": "hancock_003_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 0.23889877471451984, \"B\": 0.24813445634466236, \"C\": 0.2960252053631117, \"D\": 0.21694156357770605}}",
+"single_scc_option": false
+},
+"m20_k8_mean_prob_top3_mean_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_prob",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "003",
+"qid": "hancock_003_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 0.23889877471451984, \"B\": 0.24813445634466236, \"C\": 0.2960252053631117, \"D\": 0.21694156357770605}}",
+"single_scc_option": false
+}
+},
+"raw": {
+"by_mag": {
+"10": {
+"classes": {
+"A": [
+"adenocarcinoma"
+],
+"B": [
+"basaloid squamous cell carcinoma",
+"basaloid squamous carcinoma",
+"basaloid carcinoma"
+],
+"C": [
+"keratinizing squamous cell carcinoma",
+"squamous cell carcinoma with keratinization",
+"keratinizing squamous carcinoma with keratin pearls"
+],
+"D": [
+"lymphoma"
+]
+},
+"crops": [
+"C4_10x_896.png",
+"C5_10x_896.png",
+"D4_10x_896.png",
+"D5_10x_896.png",
+"D6_10x_896.png",
+"D7_10x_896.png",
+"E4_10x_896.png",
+"E5_10x_896.png"
+],
+"q0": [
+{
+"cached": false,
+"logits": {
+"A": 3.9457876649968426,
+"B": 0.1612224674953501,
+"C": 2.488810449171689,
+"D": 1.315237600519514
+},
+"probs": {
+"A": 0.753183952750556,
+"B": 0.017111389486302878,
+"C": 0.17544617054240508,
+"D": 0.05425848722073611
+},
+"top": "A"
+},
+{
+"cached": false,
+"logits": {
+"A": 3.036740960880575,
+"B": 2.20458115366585,
+"C": 0.7342184027563573,
+"D": 1.8140524514944822
+},
+"probs": {
+"A": 0.5465818124714416,
+"B": 0.23782240360873252,
+"C": 0.05466159939626912,
+"D": 0.1609341845235568
+},
+"top": "A"
+},
+{
+"cached": false,
+"logits": {
+"A": 3.5562712881726792,
+"B": 2.4903873497478575,
+"C": 1.2181022893251352,
+"D": 1.2321167726586326
+},
+"probs": {
+"A": 0.6498597340972396,
+"B": 0.2238268154432703,
+"C": 0.06271417803639019,
+"D": 0.06359927242309976
+},
+"top": "A"
+},
+{
+"cached": false,
+"logits": {
+"A": 1.388654553213987,
+"B": 3.535912724489732,
+"C": 1.3792346345922133,
+"D": 0.36029388667904655
+},
+"probs": {
+"A": 0.09166264594607361,
+"B": 0.7847562161735209,
+"C": 0.09080324537720647,
+"D": 0.03277789250319888
+},
+"top": "B"
+},
+{
+"cached": false,
+"logits": {
+"A": 1.2444155957946537,
+"B": 0.23382259808913458,
+"C": 0.8243456378189109,
+"D": 1.2507665902833098
+},
+"probs": {
+"A": 0.3303191574616853,
+"B": 0.12023718494417168,
+"C": 0.21701996912538044,
+"D": 0.3324236884687625
+},
+"top": "D"
+},
+{
+"cached": false,
+"logits": {
+"A": 0.017513514608950294,
+"B": 1.7944832917739924,
+"C": 1.205797982561468,
+"D": 1.0065150860855034
+},
+"probs": {
+"A": 0.07762823638019148,
+"B": 0.4589315218438821,
+"C": 0.25473293938619535,
+"D": 0.20870730238973115
+},
+"top": "B"
+},
+{
+"cached": false,
+"logits": {
+"A": 2.125910647267738,
+"B": 2.539466770855592,
+"C": 0.16744876905970388,
+"D": 0.07351565799210417
+},
+"probs": {
+"A": 0.3594939536170741,
+"B": 0.543621635418548,
+"C": 0.05071569759550588,
+"D": 0.046168713368871954
+},
+"top": "B"
+},
+{
+"cached": false,
+"logits": {
+"A": 1.4213033569635962,
+"B": 2.9179164718339723,
+"C": 1.6106935507472486,
+"D": 1.6846438458349613
+},
+"probs": {
+"A": 0.12537113136637,
+"B": 0.5599746440247518,
+"C": 0.15151256867964827,
+"D": 0.16314165592922983
+},
+"top": "B"
+}
+]
+},
+"20": {
+"classes": {
+"A": [
+"adenocarcinoma"
+],
+"B": [
+"basaloid squamous cell carcinoma",
+"basaloid squamous carcinoma",
+"basaloid carcinoma"
+],
+"C": [
+"keratinizing squamous cell carcinoma",
+"squamous cell carcinoma with keratinization",
+"keratinizing squamous carcinoma with keratin pearls"
+],
+"D": [
+"lymphoma"
+]
+},
+"crops": [
+"C4_20x_896.png",
+"C5_20x_896.png",
+"D4_20x_896.png",
+"D5_20x_896.png",
+"D6_20x_896.png",
+"D7_20x_896.png",
+"E4_20x_896.png",
+"E5_20x_896.png"
+],
+"q0": [
+{
+"cached": false,
+"logits": {
+"A": 3.0210632694401305,
+"B": 3.817316282827633,
+"C": 3.6875562481615693,
+"D": 2.5474597541963906
+},
+"probs": {
+"A": 0.17279013750723224,
+"B": 0.3831133098190393,
+"C": 0.33649078331277577,
+"D": 0.1076057693609527
+},
+"top": "B"
+},
+{
+"cached": false,
+"logits": {
+"A": 2.26829828431,
+"B": 3.0798210549247895,
+"C": 0.5682955126938529,
+"D": 0.6119246847584656
+},
+"probs": {
+"A": 0.27587375747824666,
+"B": 0.6210838712896277,
+"C": 0.050397450527214324,
+"D": 0.052644920704911266
+},
+"top": "B"
+},
+{
+"cached": false,
+"logits": {
+"A": 3.3737160786221074,
+"B": 3.0478693871420255,
+"C": 2.7764298186558376,
+"D": 2.37165536711546
+},
+"probs": {
+"A": 0.37888245961749206,
+"B": 0.27352125470332855,
+"C": 0.20850015071235273,
+"D": 0.13909613496682668
+},
+"top": "A"
+},
+{
+"cached": false,
+"logits": {
+"A": 3.0714876098327406,
+"B": 0.2195963990447759,
+"C": 1.114624089874273,
+"D": 3.655118206448448
+},
+"probs": {
+"A": 0.33427257869201343,
+"B": 0.01929923684125879,
+"C": 0.04723302093434298,
+"D": 0.5991951635323848
+},
+"top": "D"
+},
+{
+"cached": false,
+"logits": {
+"A": 2.253955736992105,
+"B": 0.008005857944837685,
+"C": 2.7608441567924116,
+"D": 3.5823819388378824
+},
+"probs": {
+"A": 0.15288084071131405,
+"B": 0.01617891611217829,
+"C": 0.25380016842051045,
+"D": 0.5771400747559972
+},
+"top": "D"
+},
+{
+"cached": false,
+"logits": {
+"A": 2.4468547372135365,
+"B": 1.791441070523326,
+"C": 3.5732235654129725,
+"D": 0.08881164126465567
+},
+"probs": {
+"A": 0.2128443733819103,
+"B": 0.11051459465601607,
+"C": 0.6565048526808116,
+"D": 0.020136179281262014
+},
+"top": "C"
+},
+{
+"cached": false,
+"logits": {
+"A": 2.778609679854493,
+"B": 2.185013662875513,
+"C": 2.646282592194235,
+"D": 1.447659817198504
+},
+"probs": {
+"A": 0.3713857583820133,
+"B": 0.20513027917043394,
+"C": 0.32535412833208877,
+"D": 0.09812983411546386
+},
+"top": "A"
+},
+{
+"cached": false,
+"logits": {
+"A": 0.11212492657452384,
+"B": 3.481347529968472,
+"C": 3.800003516674251,
+"D": 2.558655414501155
+},
+"probs": {
+"A": 0.012260291945936863,
+"B": 0.3562341881654164,
+"C": 0.48992108798479694,
+"D": 0.14158443190384984
+},
+"top": "C"
+}
+]
+}
+},
+"qid": "hancock_003_q00"
+}
+},
+"hancock_003_q01": {
+"preds": {
+"frozen": {
+"config": {
+"q0_magnification": 10,
+"q0_rule": "mean_prob",
+"q1_magnification": 20,
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "B",
+"patient_id": "003",
+"qid": "hancock_003_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": false}}",
+"single_scc_option": false
+},
+"m10_k8_majority_vote_frac_argmax_present0.25": {
+"config": {
+"magnification": 10,
+"q0_rule": "majority_vote",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "003",
+"qid": "hancock_003_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": true}}",
+"single_scc_option": false
+},
+"m10_k8_majority_vote_max_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "majority_vote",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "003",
+"qid": "hancock_003_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": true}}",
+"single_scc_option": false
+},
+"m10_k8_majority_vote_max_prob0.7": {
+"config": {
+"magnification": 10,
+"q0_rule": "majority_vote",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "B",
+"patient_id": "003",
+"qid": "hancock_003_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": false}}",
+"single_scc_option": false
+},
+"m10_k8_majority_vote_top3_mean_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "majority_vote",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "003",
+"qid": "hancock_003_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": true}}",
+"single_scc_option": false
+},
+"m10_k8_mean_logit_frac_argmax_present0.25": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_logit",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "003",
+"qid": "hancock_003_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": true}}",
+"single_scc_option": false
+},
+"m10_k8_mean_logit_max_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_logit",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "003",
+"qid": "hancock_003_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": true}}",
+"single_scc_option": false
+},
+"m10_k8_mean_logit_max_prob0.7": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_logit",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "B",
+"patient_id": "003",
+"qid": "hancock_003_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": false}}",
+"single_scc_option": false
+},
+"m10_k8_mean_logit_top3_mean_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_logit",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "003",
+"qid": "hancock_003_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": true}}",
+"single_scc_option": false
+},
+"m10_k8_mean_prob_frac_argmax_present0.25": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_prob",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "003",
+"qid": "hancock_003_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": true}}",
+"single_scc_option": false
+},
+"m10_k8_mean_prob_max_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_prob",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "003",
+"qid": "hancock_003_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": true}}",
+"single_scc_option": false
+},
+"m10_k8_mean_prob_max_prob0.7": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_prob",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "B",
+"patient_id": "003",
+"qid": "hancock_003_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": false}}",
+"single_scc_option": false
+},
+"m10_k8_mean_prob_top3_mean_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_prob",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "003",
+"qid": "hancock_003_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": true}}",
+"single_scc_option": false
+},
+"m20_k8_majority_vote_frac_argmax_present0.25": {
+"config": {
+"magnification": 20,
+"q0_rule": "majority_vote",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "B",
+"patient_id": "003",
+"qid": "hancock_003_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": false}}",
+"single_scc_option": false
+},
+"m20_k8_majority_vote_max_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "majority_vote",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "003",
+"qid": "hancock_003_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": true}}",
+"single_scc_option": false
+},
+"m20_k8_majority_vote_max_prob0.7": {
+"config": {
+"magnification": 20,
+"q0_rule": "majority_vote",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "003",
+"qid": "hancock_003_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": true}}",
+"single_scc_option": false
+},
+"m20_k8_majority_vote_top3_mean_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "majority_vote",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "B",
+"patient_id": "003",
+"qid": "hancock_003_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": false}}",
+"single_scc_option": false
+},
+"m20_k8_mean_logit_frac_argmax_present0.25": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_logit",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "B",
+"patient_id": "003",
+"qid": "hancock_003_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": false}}",
+"single_scc_option": false
+},
+"m20_k8_mean_logit_max_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_logit",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "003",
+"qid": "hancock_003_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": true}}",
+"single_scc_option": false
+},
+"m20_k8_mean_logit_max_prob0.7": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_logit",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "003",
+"qid": "hancock_003_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": true}}",
+"single_scc_option": false
+},
+"m20_k8_mean_logit_top3_mean_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_logit",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "B",
+"patient_id": "003",
+"qid": "hancock_003_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": false}}",
+"single_scc_option": false
+},
+"m20_k8_mean_prob_frac_argmax_present0.25": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_prob",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "B",
+"patient_id": "003",
+"qid": "hancock_003_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": false}}",
+"single_scc_option": false
+},
+"m20_k8_mean_prob_max_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_prob",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "003",
+"qid": "hancock_003_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": true}}",
+"single_scc_option": false
+},
+"m20_k8_mean_prob_max_prob0.7": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_prob",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "003",
+"qid": "hancock_003_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": true}}",
+"single_scc_option": false
+},
+"m20_k8_mean_prob_top3_mean_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_prob",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "B",
+"mode": "conch_direct",
+"n_options": 2,
+"parse_ok": true,
+"parsed": "B",
+"patient_id": "003",
+"qid": "hancock_003_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"perineural\": false}}",
+"single_scc_option": false
+}
+},
+"raw": {
+"by_mag": {
+"10": {
+"asked": [
+"perineural"
+],
+"crops": [
+"C4_10x_896.png",
+"C5_10x_896.png",
+"D4_10x_896.png",
+"D5_10x_896.png",
+"D6_10x_896.png",
+"D7_10x_896.png",
+"E4_10x_896.png",
+"E5_10x_896.png"
+],
+"q1": {
+"perineural": [
+{
+"cached": false,
+"logits": {
+"other_tissue": 0.739147945591685,
+"present": 2.738181515823693,
+"structure_without_tumor": 3.758307680982809,
+"tumor_only": 2.736653729477747
+},
+"probs": {
+"other_tissue": 0.027603988803850985,
+"present": 0.20377039685848702,
+"structure_without_tumor": 0.5651662974168541,
+"tumor_only": 0.20345931692080774
+},
+"top": "structure_without_tumor"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 2.791352438411262,
+"present": 2.7641362407288694,
+"structure_without_tumor": 2.8048552754435105,
+"tumor_only": 1.5584987138807007
+},
+"probs": {
+"other_tissue": 0.3050449974801878,
+"present": 0.2968547912120268,
+"structure_without_tumor": 0.30919190486855364,
+"tumor_only": 0.08890830643923167
+},
+"top": "structure_without_tumor"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 1.5679384212457192,
+"present": 3.369877300851184,
+"structure_without_tumor": 2.1607371664486625,
+"tumor_only": 1.209487748711571
+},
+"probs": {
+"other_tissue": 0.10450204349529142,
+"present": 0.633427472226392,
+"structure_without_tumor": 0.18904883565570185,
+"tumor_only": 0.07302164862261477
+},
+"top": "present"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 2.501828819622327,
+"present": 3.706738454505113,
+"structure_without_tumor": 2.1627673007707178,
+"tumor_only": 0.7433319534857246
+},
+"probs": {
+"other_tissue": 0.19152685759850474,
+"present": 0.6390212329477624,
+"structure_without_tumor": 0.1364511299931119,
+"tumor_only": 0.03300077946062097
+},
+"top": "present"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 2.540688666146318,
+"present": 3.516011447668758,
+"structure_without_tumor": 2.059561375353418,
+"tumor_only": 3.731774552570257
+},
+"probs": {
+"other_tissue": 0.13226180329753215,
+"present": 0.350761357182152,
+"structure_without_tumor": 0.08174920016783419,
+"tumor_only": 0.43522763935248154
+},
+"top": "tumor_only"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 1.505820125688322,
+"present": 3.235057069960658,
+"structure_without_tumor": 0.5794043886306518,
+"tumor_only": 3.438768591807401
+},
+"probs": {
+"other_tissue": 0.07172481770185118,
+"present": 0.40426627787963965,
+"structure_without_tumor": 0.028400907054054837,
+"tumor_only": 0.4956079973644544
+},
+"top": "tumor_only"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 1.2581368242583766,
+"present": 3.914562220249308,
+"structure_without_tumor": 0.3825705279451923,
+"tumor_only": 3.750164732346817
+},
+"probs": {
+"other_tissue": 0.03603907127739948,
+"present": 0.5133865443445308,
+"structure_without_tumor": 0.01501481479775498,
+"tumor_only": 0.43555956958031483
+},
+"top": "present"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 2.060658100882655,
+"present": 2.9748489245682315,
+"structure_without_tumor": 2.237000837147286,
+"tumor_only": 1.0957942662116449
+},
+"probs": {
+"other_tissue": 0.19729167310720255,
+"present": 0.49219453348271935,
+"structure_without_tumor": 0.2353387449694446,
+"tumor_only": 0.07517504844063358
+},
+"top": "present"
+}
+]
+}
+},
+"20": {
+"asked": [
+"perineural"
+],
+"crops": [
+"C4_20x_896.png",
+"C5_20x_896.png",
+"D4_20x_896.png",
+"D5_20x_896.png",
+"D6_20x_896.png",
+"D7_20x_896.png",
+"E4_20x_896.png",
+"E5_20x_896.png"
+],
+"q1": {
+"perineural": [
+{
+"cached": false,
+"logits": {
+"other_tissue": 0.34652235189213465,
+"present": 0.396948599633491,
+"structure_without_tumor": 2.6953717884642954,
+"tumor_only": 1.3569551323029478
+},
+"probs": {
+"other_tissue": 0.06547921782399849,
+"present": 0.06886575672981995,
+"structure_without_tumor": 0.6857973965086952,
+"tumor_only": 0.1798576289374865
+},
+"top": "structure_without_tumor"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 2.927141125627823,
+"present": 1.172380040429833,
+"structure_without_tumor": 0.9863291374641143,
+"tumor_only": 1.5447259870008223
+},
+"probs": {
+"other_tissue": 0.6379554568088511,
+"present": 0.1103334758936366,
+"structure_without_tumor": 0.09160230872920314,
+"tumor_only": 0.16010875856830925
+},
+"top": "other_tissue"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 2.8673311988908767,
+"present": 3.8857812813390065,
+"structure_without_tumor": 3.9515004129112015,
+"tumor_only": 3.244147732505067
+},
+"probs": {
+"other_tissue": 0.12219682162119748,
+"present": 0.33835076349529386,
+"structure_without_tumor": 0.3613338238225569,
+"tumor_only": 0.17811859106095174
+},
+"top": "structure_without_tumor"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 1.786287652628878,
+"present": 2.167629371144138,
+"structure_without_tumor": 3.5032255353465995,
+"tumor_only": 2.431981946944114
+},
+"probs": {
+"other_tissue": 0.10061361402316016,
+"present": 0.1473232710868752,
+"structure_without_tumor": 0.5601616817613647,
+"tumor_only": 0.19190143312859975
+},
+"top": "structure_without_tumor"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 1.523932547803673,
+"present": 0.35081150238582504,
+"structure_without_tumor": 0.6123402483666092,
+"tumor_only": 0.3713643772223221
+},
+"probs": {
+"other_tissue": 0.4933135754103924,
+"present": 0.15263111269192067,
+"structure_without_tumor": 0.19825473178679923,
+"tumor_only": 0.1558005801108877
+},
+"top": "other_tissue"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 3.6624927319581944,
+"present": 2.424401427769746,
+"structure_without_tumor": 0.9782848941257533,
+"tumor_only": 1.247000530183347
+},
+"probs": {
+"other_tissue": 0.6908292426727182,
+"present": 0.20029702158544527,
+"structure_without_tumor": 0.04716654453977466,
+"tumor_only": 0.06170719120206199
+},
+"top": "other_tissue"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 0.7391272031740668,
+"present": 3.950266119853623,
+"structure_without_tumor": 0.9775202856970003,
+"tumor_only": 2.3068982545672805
+},
+"probs": {
+"other_tissue": 0.03137503149304877,
+"present": 0.778330559715237,
+"structure_without_tumor": 0.03982144091678508,
+"tumor_only": 0.15047296787492923
+},
+"top": "present"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 2.59546271535532,
+"present": 2.1585332249720826,
+"structure_without_tumor": 2.317963738320097,
+"tumor_only": 0.4496333867092959
+},
+"probs": {
+"other_tissue": 0.3967208153450363,
+"present": 0.2562883831174301,
+"structure_without_tumor": 0.30058597524501063,
+"tumor_only": 0.046404826292523106
+},
+"top": "other_tissue"
+}
+]
+}
+}
+},
+"qid": "hancock_003_q01"
+}
+},
+"hancock_004_q00": {
+"preds": {
+"frozen": {
+"config": {
+"q0_magnification": 10,
+"q0_rule": "mean_prob",
+"q1_magnification": 20,
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "004",
+"qid": "hancock_004_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 0.4039634246136139, \"B\": 0.2048726246115707, \"C\": 0.2018466219920979, \"D\": 0.1893173287827176}}",
+"single_scc_option": false
+},
+"m10_k8_majority_vote_frac_argmax_present0.25": {
+"config": {
+"magnification": 10,
+"q0_rule": "majority_vote",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "004",
+"qid": "hancock_004_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 5.000403963424613, \"B\": 1.0002048726246116, \"C\": 1.0002018466219922, \"D\": 1.0001893173287828}}",
+"single_scc_option": false
+},
+"m10_k8_majority_vote_max_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "majority_vote",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "004",
+"qid": "hancock_004_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 5.000403963424613, \"B\": 1.0002048726246116, \"C\": 1.0002018466219922, \"D\": 1.0001893173287828}}",
+"single_scc_option": false
+},
+"m10_k8_majority_vote_max_prob0.7": {
+"config": {
+"magnification": 10,
+"q0_rule": "majority_vote",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "004",
+"qid": "hancock_004_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 5.000403963424613, \"B\": 1.0002048726246116, \"C\": 1.0002018466219922, \"D\": 1.0001893173287828}}",
+"single_scc_option": false
+},
+"m10_k8_majority_vote_top3_mean_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "majority_vote",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "004",
+"qid": "hancock_004_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 5.000403963424613, \"B\": 1.0002048726246116, \"C\": 1.0002018466219922, \"D\": 1.0001893173287828}}",
+"single_scc_option": false
+},
+"m10_k8_mean_logit_frac_argmax_present0.25": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_logit",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "004",
+"qid": "hancock_004_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 2.5089556282136223, \"B\": 1.6902598256027594, \"C\": 1.5057767037020149, \"D\": 1.6037944021102426}}",
+"single_scc_option": false
+},
+"m10_k8_mean_logit_max_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_logit",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "004",
+"qid": "hancock_004_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 2.5089556282136223, \"B\": 1.6902598256027594, \"C\": 1.5057767037020149, \"D\": 1.6037944021102426}}",
+"single_scc_option": false
+},
+"m10_k8_mean_logit_max_prob0.7": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_logit",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "004",
+"qid": "hancock_004_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 2.5089556282136223, \"B\": 1.6902598256027594, \"C\": 1.5057767037020149, \"D\": 1.6037944021102426}}",
+"single_scc_option": false
+},
+"m10_k8_mean_logit_top3_mean_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_logit",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "004",
+"qid": "hancock_004_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 2.5089556282136223, \"B\": 1.6902598256027594, \"C\": 1.5057767037020149, \"D\": 1.6037944021102426}}",
+"single_scc_option": false
+},
+"m10_k8_mean_prob_frac_argmax_present0.25": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_prob",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "004",
+"qid": "hancock_004_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 0.4039634246136139, \"B\": 0.2048726246115707, \"C\": 0.2018466219920979, \"D\": 0.1893173287827176}}",
+"single_scc_option": false
+},
+"m10_k8_mean_prob_max_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_prob",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "004",
+"qid": "hancock_004_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 0.4039634246136139, \"B\": 0.2048726246115707, \"C\": 0.2018466219920979, \"D\": 0.1893173287827176}}",
+"single_scc_option": false
+},
+"m10_k8_mean_prob_max_prob0.7": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_prob",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "004",
+"qid": "hancock_004_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 0.4039634246136139, \"B\": 0.2048726246115707, \"C\": 0.2018466219920979, \"D\": 0.1893173287827176}}",
+"single_scc_option": false
+},
+"m10_k8_mean_prob_top3_mean_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_prob",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "004",
+"qid": "hancock_004_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 0.4039634246136139, \"B\": 0.2048726246115707, \"C\": 0.2018466219920979, \"D\": 0.1893173287827176}}",
+"single_scc_option": false
+},
+"m20_k8_majority_vote_frac_argmax_present0.25": {
+"config": {
+"magnification": 20,
+"q0_rule": "majority_vote",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "D",
+"patient_id": "004",
+"qid": "hancock_004_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 1.0001802113960232, \"B\": 0.00012594460239267487, \"C\": 3.0003148560584756, \"D\": 4.000378987943109}}",
+"single_scc_option": false
+},
+"m20_k8_majority_vote_max_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "majority_vote",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "D",
+"patient_id": "004",
+"qid": "hancock_004_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 1.0001802113960232, \"B\": 0.00012594460239267487, \"C\": 3.0003148560584756, \"D\": 4.000378987943109}}",
+"single_scc_option": false
+},
+"m20_k8_majority_vote_max_prob0.7": {
+"config": {
+"magnification": 20,
+"q0_rule": "majority_vote",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "D",
+"patient_id": "004",
+"qid": "hancock_004_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 1.0001802113960232, \"B\": 0.00012594460239267487, \"C\": 3.0003148560584756, \"D\": 4.000378987943109}}",
+"single_scc_option": false
+},
+"m20_k8_majority_vote_top3_mean_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "majority_vote",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "D",
+"patient_id": "004",
+"qid": "hancock_004_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 1.0001802113960232, \"B\": 0.00012594460239267487, \"C\": 3.0003148560584756, \"D\": 4.000378987943109}}",
+"single_scc_option": false
+},
+"m20_k8_mean_logit_frac_argmax_present0.25": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_logit",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "D",
+"patient_id": "004",
+"qid": "hancock_004_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 1.679195682954531, \"B\": 1.4683495443075623, \"C\": 2.523811401355946, \"D\": 2.820981611071921}}",
+"single_scc_option": false
+},
+"m20_k8_mean_logit_max_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_logit",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "D",
+"patient_id": "004",
+"qid": "hancock_004_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 1.679195682954531, \"B\": 1.4683495443075623, \"C\": 2.523811401355946, \"D\": 2.820981611071921}}",
+"single_scc_option": false
+},
+"m20_k8_mean_logit_max_prob0.7": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_logit",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "D",
+"patient_id": "004",
+"qid": "hancock_004_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 1.679195682954531, \"B\": 1.4683495443075623, \"C\": 2.523811401355946, \"D\": 2.820981611071921}}",
+"single_scc_option": false
+},
+"m20_k8_mean_logit_top3_mean_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_logit",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "D",
+"patient_id": "004",
+"qid": "hancock_004_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 1.679195682954531, \"B\": 1.4683495443075623, \"C\": 2.523811401355946, \"D\": 2.820981611071921}}",
+"single_scc_option": false
+},
+"m20_k8_mean_prob_frac_argmax_present0.25": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_prob",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "D",
+"patient_id": "004",
+"qid": "hancock_004_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 0.1802113960232465, \"B\": 0.12594460239267488, \"C\": 0.31485605847538095, \"D\": 0.37898794310869766}}",
+"single_scc_option": false
+},
+"m20_k8_mean_prob_max_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_prob",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "D",
+"patient_id": "004",
+"qid": "hancock_004_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 0.1802113960232465, \"B\": 0.12594460239267488, \"C\": 0.31485605847538095, \"D\": 0.37898794310869766}}",
+"single_scc_option": false
+},
+"m20_k8_mean_prob_max_prob0.7": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_prob",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "D",
+"patient_id": "004",
+"qid": "hancock_004_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 0.1802113960232465, \"B\": 0.12594460239267488, \"C\": 0.31485605847538095, \"D\": 0.37898794310869766}}",
+"single_scc_option": false
+},
+"m20_k8_mean_prob_top3_mean_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_prob",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "C",
+"mode": "conch_direct",
+"n_options": 4,
+"parse_ok": true,
+"parsed": "D",
+"patient_id": "004",
+"qid": "hancock_004_q00",
+"question_type": "HE_histologic_type",
+"raw_output": "{\"scores\": {\"A\": 0.1802113960232465, \"B\": 0.12594460239267488, \"C\": 0.31485605847538095, \"D\": 0.37898794310869766}}",
+"single_scc_option": false
+}
+},
+"raw": {
+"by_mag": {
+"10": {
+"classes": {
+"A": [
+"adenocarcinoma"
+],
+"B": [
+"basaloid squamous cell carcinoma",
+"basaloid squamous carcinoma",
+"basaloid carcinoma"
+],
+"C": [
+"keratinizing squamous cell carcinoma",
+"squamous cell carcinoma with keratinization",
+"keratinizing squamous carcinoma with keratin pearls"
+],
+"D": [
+"lymphoma"
+]
+},
+"crops": [
+"C4_10x_896.png",
+"C5_10x_896.png",
+"C6_10x_896.png",
+"C7_10x_896.png",
+"D4_10x_896.png",
+"D5_10x_896.png",
+"D6_10x_896.png",
+"D7_10x_896.png"
+],
+"q0": [
+{
+"cached": false,
+"logits": {
+"A": 3.03679675083141,
+"B": 1.6947883185618113,
+"C": 2.3092373793862686,
+"D": 0.4991522132845052
+},
+"probs": {
+"A": 0.5484081911980772,
+"B": 0.1433101914302143,
+"C": 0.2649286415806862,
+"D": 0.04335297579102242
+},
+"top": "A"
+},
+{
+"cached": false,
+"logits": {
+"A": 3.222082091694003,
+"B": 2.486233859433762,
+"C": 0.3128817267943458,
+"D": 2.6961695370775187
+},
+"probs": {
+"A": 0.47066930305410665,
+"B": 0.22549714508798654,
+"C": 0.02566056469741673,
+"D": 0.27817298716049016
+},
+"top": "A"
+},
+{
+"cached": false,
+"logits": {
+"A": 1.1260696128648289,
+"B": 0.7474847285440402,
+"C": 0.04462075499419898,
+"D": 1.0878523044498147
+},
+"probs": {
+"A": 0.3348471267957542,
+"B": 0.22931330335459837,
+"C": 0.11354795195412706,
+"D": 0.32229161789552035
+},
+"top": "A"
+},
+{
+"cached": false,
+"logits": {
+"A": 2.3717688543658766,
+"B": 1.8849209478450386,
+"C": 3.7601189470362035,
+"D": 1.8944691356700143
+},
+"probs": {
+"A": 0.16017302737310532,
+"B": 0.09843601522526739,
+"C": 0.6420105551969205,
+"D": 0.0993804022047068
+},
+"top": "C"
+},
+{
+"cached": false,
+"logits": {
+"A": 3.4827868630162993,
+"B": 3.016393841290107,
+"C": 0.1928017254353598,
+"D": 0.018286706107062466
+},
+"probs": {
+"A": 0.5896908757945647,
+"B": 0.3698899165523753,
+"C": 0.021968581581012614,
+"D": 0.01845062607204732
+},
+"top": "A"
+},
+{
+"cached": false,
+"logits": {
+"A": 0.9052997175037693,
+"B": 3.081112568444763,
+"C": 2.2346135517724486,
+"D": 2.2229176892589146
+},
+"probs": {
+"A": 0.05772902844788887,
+"B": 0.5085548066131099,
+"C": 0.2181262391720218,
+"D": 0.21558992576697952
+},
+"top": "B"
+},
+{
+"cached": false,
+"logits": {
+"A": 2.1208049130919524,
+"B": 0.2240002288818496,
+"C": 2.253792420255686,
+"D": 2.6872326545257956
+},
+"probs": {
+"A": 0.24665507084925306,
+"B": 0.037009928043241797,
+"C": 0.2817382345342462,
+"D": 0.43459676657325896
+},
+"top": "D"
+},
+{
+"cached": false,
+"logits": {
+"A": 3.8060362223408353,
+"B": 0.38714411182070446,
+"C": 0.9381471239416077,
+"D": 1.724274976508318
+},
+"probs": {
+"A": 0.8235347733961609,
+"B": 0.026969690585771717,
+"C": 0.04679220722035228,
+"D": 0.10270332879771514
+},
+"top": "A"
+}
+]
+},
+"20": {
+"classes": {
+"A": [
+"adenocarcinoma"
+],
+"B": [
+"basaloid squamous cell carcinoma",
+"basaloid squamous carcinoma",
+"basaloid carcinoma"
+],
+"C": [
+"keratinizing squamous cell carcinoma",
+"squamous cell carcinoma with keratinization",
+"keratinizing squamous carcinoma with keratin pearls"
+],
+"D": [
+"lymphoma"
+]
+},
+"crops": [
+"C4_20x_896.png",
+"C5_20x_896.png",
+"C6_20x_896.png",
+"C7_20x_896.png",
+"D4_20x_896.png",
+"D5_20x_896.png",
+"D6_20x_896.png",
+"D7_20x_896.png"
+],
+"q0": [
+{
+"cached": false,
+"logits": {
+"A": 1.7740479573039982,
+"B": 1.1373201094460552,
+"C": 1.1239965631959774,
+"D": 2.3773900495404034
+},
+"probs": {
+"A": 0.25778123913643686,
+"B": 0.1363715937915165,
+"C": 0.13456669110661748,
+"D": 0.47128047596542916
+},
+"top": "D"
+},
+{
+"cached": false,
+"logits": {
+"A": 1.9390908443385866,
+"B": 0.9463120070881847,
+"C": 3.143919893736833,
+"D": 3.4783363031349364
+},
+"probs": {
+"A": 0.10674857838652821,
+"B": 0.03955521316539958,
+"C": 0.3561334015785975,
+"D": 0.4975628068694745
+},
+"top": "D"
+},
+{
+"cached": false,
+"logits": {
+"A": 2.0743371292553623,
+"B": 0.08146381863736026,
+"C": 1.9872697584193801,
+"D": 3.8253009215176657
+},
+"probs": {
+"A": 0.1279906593067106,
+"B": 0.017445539090820226,
+"C": 0.11731820174987034,
+"D": 0.7372455998525989
+},
+"top": "D"
+},
+{
+"cached": false,
+"logits": {
+"A": 2.122720844907811,
+"B": 2.058415774012552,
+"C": 2.4013678074698332,
+"D": 1.9498497217804027
+},
+"probs": {
+"A": 0.2438842554354677,
+"B": 0.22869487211272344,
+"C": 0.32225421200286275,
+"D": 0.20516666044894608
+},
+"top": "C"
+},
+{
+"cached": false,
+"logits": {
+"A": 2.8926381404780233,
+"B": 1.3509090751951383,
+"C": 0.5181227039171877,
+"D": 2.2570187006603897
+},
+"probs": {
+"A": 0.5444613565211028,
+"B": 0.11652057932768015,
+"C": 0.050667340565124036,
+"D": 0.288350723586093
+},
+"top": "A"
+},
+{
+"cached": false,
+"logits": {
+"A": 2.206453216460539,
+"B": 0.12232375874064914,
+"C": 3.9546661349932037,
+"D": 1.7042642655530134
+},
+"probs": {
+"A": 0.13379809898297687,
+"B": 0.01664654158058357,
+"C": 0.7685801550772863,
+"D": 0.08097520435915315
+},
+"top": "C"
+},
+{
+"cached": false,
+"logits": {
+"A": 0.0638513603121853,
+"B": 2.968943296011883,
+"C": 3.624875761561141,
+"D": 3.0183083425944055
+},
+"probs": {
+"A": 0.013576357655475116,
+"B": 0.24799827933409269,
+"C": 0.4778774283301868,
+"D": 0.2605479346802453
+},
+"top": "C"
+},
+{
+"cached": false,
+"logits": {
+"A": 0.36042597057974163,
+"B": 3.0811085153286766,
+"C": 3.4362725875540128,
+"D": 3.957384583794152
+},
+"probs": {
+"A": 0.013450622761273767,
+"B": 0.20432420073858296,
+"C": 0.2914510373925022,
+"D": 0.490774139107641
+},
+"top": "D"
+}
+]
+}
+},
+"qid": "hancock_004_q00"
+}
+},
+"hancock_004_q01": {
+"preds": {
+"frozen": {
+"config": {
+"q0_magnification": 10,
+"q0_rule": "mean_prob",
+"q1_magnification": 20,
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "004",
+"qid": "hancock_004_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": false, \"lymphovascular\": false}}",
+"single_scc_option": false
+},
+"m10_k8_majority_vote_frac_argmax_present0.25": {
+"config": {
+"magnification": 10,
+"q0_rule": "majority_vote",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "004",
+"qid": "hancock_004_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": true, \"lymphovascular\": true}}",
+"single_scc_option": false
+},
+"m10_k8_majority_vote_max_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "majority_vote",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "004",
+"qid": "hancock_004_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": true, \"lymphovascular\": true}}",
+"single_scc_option": false
+},
+"m10_k8_majority_vote_max_prob0.7": {
+"config": {
+"magnification": 10,
+"q0_rule": "majority_vote",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "004",
+"qid": "hancock_004_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": false, \"lymphovascular\": false}}",
+"single_scc_option": false
+},
+"m10_k8_majority_vote_top3_mean_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "majority_vote",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "004",
+"qid": "hancock_004_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": true, \"lymphovascular\": true}}",
+"single_scc_option": false
+},
+"m10_k8_mean_logit_frac_argmax_present0.25": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_logit",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "004",
+"qid": "hancock_004_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": true, \"lymphovascular\": true}}",
+"single_scc_option": false
+},
+"m10_k8_mean_logit_max_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_logit",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "004",
+"qid": "hancock_004_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": true, \"lymphovascular\": true}}",
+"single_scc_option": false
+},
+"m10_k8_mean_logit_max_prob0.7": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_logit",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "004",
+"qid": "hancock_004_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": false, \"lymphovascular\": false}}",
+"single_scc_option": false
+},
+"m10_k8_mean_logit_top3_mean_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_logit",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "004",
+"qid": "hancock_004_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": true, \"lymphovascular\": true}}",
+"single_scc_option": false
+},
+"m10_k8_mean_prob_frac_argmax_present0.25": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_prob",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "004",
+"qid": "hancock_004_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": true, \"lymphovascular\": true}}",
+"single_scc_option": false
+},
+"m10_k8_mean_prob_max_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_prob",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "004",
+"qid": "hancock_004_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": true, \"lymphovascular\": true}}",
+"single_scc_option": false
+},
+"m10_k8_mean_prob_max_prob0.7": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_prob",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "004",
+"qid": "hancock_004_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": false, \"lymphovascular\": false}}",
+"single_scc_option": false
+},
+"m10_k8_mean_prob_top3_mean_prob0.5": {
+"config": {
+"magnification": 10,
+"q0_rule": "mean_prob",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "004",
+"qid": "hancock_004_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": true, \"lymphovascular\": true}}",
+"single_scc_option": false
+},
+"m20_k8_majority_vote_frac_argmax_present0.25": {
+"config": {
+"magnification": 20,
+"q0_rule": "majority_vote",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "004",
+"qid": "hancock_004_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": false, \"lymphovascular\": false}}",
+"single_scc_option": false
+},
+"m20_k8_majority_vote_max_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "majority_vote",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "004",
+"qid": "hancock_004_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": true, \"lymphovascular\": true}}",
+"single_scc_option": false
+},
+"m20_k8_majority_vote_max_prob0.7": {
+"config": {
+"magnification": 20,
+"q0_rule": "majority_vote",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "004",
+"qid": "hancock_004_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": false, \"lymphovascular\": false}}",
+"single_scc_option": false
+},
+"m20_k8_majority_vote_top3_mean_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "majority_vote",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "004",
+"qid": "hancock_004_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": false, \"lymphovascular\": false}}",
+"single_scc_option": false
+},
+"m20_k8_mean_logit_frac_argmax_present0.25": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_logit",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "004",
+"qid": "hancock_004_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": false, \"lymphovascular\": false}}",
+"single_scc_option": false
+},
+"m20_k8_mean_logit_max_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_logit",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "004",
+"qid": "hancock_004_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": true, \"lymphovascular\": true}}",
+"single_scc_option": false
+},
+"m20_k8_mean_logit_max_prob0.7": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_logit",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "004",
+"qid": "hancock_004_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": false, \"lymphovascular\": false}}",
+"single_scc_option": false
+},
+"m20_k8_mean_logit_top3_mean_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_logit",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "004",
+"qid": "hancock_004_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": false, \"lymphovascular\": false}}",
+"single_scc_option": false
+},
+"m20_k8_mean_prob_frac_argmax_present0.25": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_prob",
+"q1_rule": "frac_argmax_present",
+"q1_threshold": 0.25,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "004",
+"qid": "hancock_004_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": false, \"lymphovascular\": false}}",
+"single_scc_option": false
+},
+"m20_k8_mean_prob_max_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_prob",
+"q1_rule": "max_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": true,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "A",
+"patient_id": "004",
+"qid": "hancock_004_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": true, \"lymphovascular\": true}}",
+"single_scc_option": false
+},
+"m20_k8_mean_prob_max_prob0.7": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_prob",
+"q1_rule": "max_prob",
+"q1_threshold": 0.7,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "004",
+"qid": "hancock_004_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": false, \"lymphovascular\": false}}",
+"single_scc_option": false
+},
+"m20_k8_mean_prob_top3_mean_prob0.5": {
+"config": {
+"magnification": 20,
+"q0_rule": "mean_prob",
+"q1_rule": "top3_mean_prob",
+"q1_threshold": 0.5,
+"top_k": 8
+},
+"correct": false,
+"error": null,
+"ground_truth": "A",
+"mode": "conch_direct",
+"n_options": 3,
+"parse_ok": true,
+"parsed": "C",
+"patient_id": "004",
+"qid": "hancock_004_q01",
+"question_type": "HE_invasion",
+"raw_output": "{\"decisions\": {\"vascular\": false, \"lymphovascular\": false}}",
+"single_scc_option": false
+}
+},
+"raw": {
+"by_mag": {
+"10": {
+"asked": [
+"vascular",
+"lymphovascular"
+],
+"crops": [
+"C4_10x_896.png",
+"C5_10x_896.png",
+"C6_10x_896.png",
+"C7_10x_896.png",
+"D4_10x_896.png",
+"D5_10x_896.png",
+"D6_10x_896.png",
+"D7_10x_896.png"
+],
+"q1": {
+"lymphovascular": [
+{
+"cached": false,
+"logits": {
+"other_tissue": 0.3116629309453327,
+"present": 0.6004197955381748,
+"structure_without_tumor": 0.9484952061471466,
+"tumor_only": 0.08835840751876876
+},
+"probs": {
+"other_tissue": 0.19900017348005003,
+"present": 0.2656188963787894,
+"structure_without_tumor": 0.37620641607725963,
+"tumor_only": 0.15917451406390087
+},
+"top": "structure_without_tumor"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 1.8022080541973147,
+"present": 1.2879548840495876,
+"structure_without_tumor": 0.48254540458592204,
+"tumor_only": 0.5791859971991776
+},
+"probs": {
+"other_tissue": 0.4630676378472848,
+"present": 0.2768899014072589,
+"structure_without_tumor": 0.12374345112773541,
+"tumor_only": 0.1362990096177209
+},
+"top": "other_tissue"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 1.4262431517984362,
+"present": 2.8791336345156213,
+"structure_without_tumor": 3.59506056279305,
+"tumor_only": 0.2055983665942172
+},
+"probs": {
+"other_tissue": 0.06984007205695837,
+"present": 0.2985980713148779,
+"structure_without_tumor": 0.6109562509707446,
+"tumor_only": 0.020605605657419108
+},
+"top": "structure_without_tumor"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 2.0083047156515548,
+"present": 3.887390368425272,
+"structure_without_tumor": 0.5729978426097537,
+"tumor_only": 2.862501553446147
+},
+"probs": {
+"other_tissue": 0.0986675506764903,
+"present": 0.6460273096884486,
+"structure_without_tumor": 0.023487051096943587,
+"tumor_only": 0.2318180885381176
+},
+"top": "present"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 0.4936263855473033,
+"present": 1.0775166200111281,
+"structure_without_tumor": 0.35054900351458806,
+"tumor_only": 2.4703022521914395
+},
+"probs": {
+"other_tissue": 0.09192533227064416,
+"present": 0.16482212732791504,
+"structure_without_tumor": 0.07967049047711132,
+"tumor_only": 0.6635820499243293
+},
+"top": "tumor_only"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 2.1806079256896926,
+"present": 3.898501866966597,
+"structure_without_tumor": 0.3955357310495216,
+"tumor_only": 3.2158500680834097
+},
+"probs": {
+"other_tissue": 0.10464243638942217,
+"present": 0.583149223895356,
+"structure_without_tumor": 0.017557425684258002,
+"tumor_only": 0.29465091403096383
+},
+"top": "present"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 0.894678884427481,
+"present": 2.700818699647111,
+"structure_without_tumor": 0.2980468450812605,
+"tumor_only": 2.0413149619886255
+},
+"probs": {
+"other_tissue": 0.0927200361586275,
+"present": 0.564378092815288,
+"structure_without_tumor": 0.05105750515949304,
+"tumor_only": 0.2918443658665915
+},
+"top": "present"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 3.899954074618463,
+"present": 1.1292477327136834,
+"structure_without_tumor": 2.6791156935164744,
+"tumor_only": 0.28753878399960897
+},
+"probs": {
+"other_tissue": 0.7222369746329194,
+"present": 0.04522486123035605,
+"structure_without_tumor": 0.21304745272674747,
+"tumor_only": 0.019490711409977136
+},
+"top": "other_tissue"
+}
+],
+"vascular": [
+{
+"cached": false,
+"logits": {
+"other_tissue": 0.3116629309453327,
+"present": 0.6004197955381748,
+"structure_without_tumor": 0.9484952061471466,
+"tumor_only": 0.08835840751876876
+},
+"probs": {
+"other_tissue": 0.19900017348005003,
+"present": 0.2656188963787894,
+"structure_without_tumor": 0.37620641607725963,
+"tumor_only": 0.15917451406390087
+},
+"top": "structure_without_tumor"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 1.8022080541973147,
+"present": 1.2879548840495876,
+"structure_without_tumor": 0.48254540458592204,
+"tumor_only": 0.5791859971991776
+},
+"probs": {
+"other_tissue": 0.4630676378472848,
+"present": 0.2768899014072589,
+"structure_without_tumor": 0.12374345112773541,
+"tumor_only": 0.1362990096177209
+},
+"top": "other_tissue"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 1.4262431517984362,
+"present": 2.8791336345156213,
+"structure_without_tumor": 3.59506056279305,
+"tumor_only": 0.2055983665942172
+},
+"probs": {
+"other_tissue": 0.06984007205695837,
+"present": 0.2985980713148779,
+"structure_without_tumor": 0.6109562509707446,
+"tumor_only": 0.020605605657419108
+},
+"top": "structure_without_tumor"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 2.0083047156515548,
+"present": 3.887390368425272,
+"structure_without_tumor": 0.5729978426097537,
+"tumor_only": 2.862501553446147
+},
+"probs": {
+"other_tissue": 0.0986675506764903,
+"present": 0.6460273096884486,
+"structure_without_tumor": 0.023487051096943587,
+"tumor_only": 0.2318180885381176
+},
+"top": "present"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 0.4936263855473033,
+"present": 1.0775166200111281,
+"structure_without_tumor": 0.35054900351458806,
+"tumor_only": 2.4703022521914395
+},
+"probs": {
+"other_tissue": 0.09192533227064416,
+"present": 0.16482212732791504,
+"structure_without_tumor": 0.07967049047711132,
+"tumor_only": 0.6635820499243293
+},
+"top": "tumor_only"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 2.1806079256896926,
+"present": 3.898501866966597,
+"structure_without_tumor": 0.3955357310495216,
+"tumor_only": 3.2158500680834097
+},
+"probs": {
+"other_tissue": 0.10464243638942217,
+"present": 0.583149223895356,
+"structure_without_tumor": 0.017557425684258002,
+"tumor_only": 0.29465091403096383
+},
+"top": "present"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 0.894678884427481,
+"present": 2.700818699647111,
+"structure_without_tumor": 0.2980468450812605,
+"tumor_only": 2.0413149619886255
+},
+"probs": {
+"other_tissue": 0.0927200361586275,
+"present": 0.564378092815288,
+"structure_without_tumor": 0.05105750515949304,
+"tumor_only": 0.2918443658665915
+},
+"top": "present"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 3.899954074618463,
+"present": 1.1292477327136834,
+"structure_without_tumor": 2.6791156935164744,
+"tumor_only": 0.28753878399960897
+},
+"probs": {
+"other_tissue": 0.7222369746329194,
+"present": 0.04522486123035605,
+"structure_without_tumor": 0.21304745272674747,
+"tumor_only": 0.019490711409977136
+},
+"top": "other_tissue"
+}
+]
+}
+},
+"20": {
+"asked": [
+"vascular",
+"lymphovascular"
+],
+"crops": [
+"C4_20x_896.png",
+"C5_20x_896.png",
+"C6_20x_896.png",
+"C7_20x_896.png",
+"D4_20x_896.png",
+"D5_20x_896.png",
+"D6_20x_896.png",
+"D7_20x_896.png"
+],
+"q1": {
+"lymphovascular": [
+{
+"cached": false,
+"logits": {
+"other_tissue": 0.5674157480845301,
+"present": 3.264714912457163,
+"structure_without_tumor": 0.43612172818909456,
+"tumor_only": 3.7198328804870178
+},
+"probs": {
+"other_tissue": 0.02493199965754107,
+"present": 0.36998085815490794,
+"structure_without_tumor": 0.021864363747609007,
+"tumor_only": 0.583222778439942
+},
+"top": "tumor_only"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 1.4556952390489124,
+"present": 0.6302097219353748,
+"structure_without_tumor": 2.708302897709781,
+"tumor_only": 1.3794284689085763
+},
+"probs": {
+"other_tissue": 0.17053067216948897,
+"present": 0.07469623272855275,
+"structure_without_tumor": 0.596764661974629,
+"tumor_only": 0.15800843312732932
+},
+"top": "structure_without_tumor"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 1.0134523518951148,
+"present": 3.7378687702339155,
+"structure_without_tumor": 0.8526778729365988,
+"tumor_only": 3.5367998800754474
+},
+"probs": {
+"other_tissue": 0.03381889523041863,
+"present": 0.5156540501125776,
+"structure_without_tumor": 0.028796250791498293,
+"tumor_only": 0.42173080386550543
+},
+"top": "present"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 3.219398928844865,
+"present": 3.062187854181996,
+"structure_without_tumor": 0.2601218378616475,
+"tumor_only": 3.5254583075915757
+},
+"probs": {
+"other_tissue": 0.30633097221152794,
+"present": 0.2617670670637291,
+"structure_without_tumor": 0.015885218694510237,
+"tumor_only": 0.41601674203023276
+},
+"top": "tumor_only"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 0.0595295464712111,
+"present": 0.4397475981561898,
+"structure_without_tumor": 1.6862314752478287,
+"tumor_only": 2.182226072682504
+},
+"probs": {
+"other_tissue": 0.06288000779687768,
+"present": 0.09196851808897905,
+"structure_without_tumor": 0.3198749700641011,
+"tumor_only": 0.5252765040500421
+},
+"top": "tumor_only"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 2.9228832079698566,
+"present": 3.4427635337569438,
+"structure_without_tumor": 1.579329584797,
+"tumor_only": 3.5624987818299996
+},
+"probs": {
+"other_tissue": 0.20667582985773253,
+"present": 0.3475928599540422,
+"structure_without_tumor": 0.05392520011396137,
+"tumor_only": 0.39180611007426386
+},
+"top": "tumor_only"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 2.9816562522444876,
+"present": 1.668674091617709,
+"structure_without_tumor": 1.087051217976285,
+"tumor_only": 0.9296820717860503
+},
+"probs": {
+"other_tissue": 0.6460468605329838,
+"present": 0.1737973351829893,
+"structure_without_tumor": 0.09715105219701406,
+"tumor_only": 0.0830047520870129
+},
+"top": "other_tissue"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 3.820416439796474,
+"present": 1.9798949944910404,
+"structure_without_tumor": 3.458106723910971,
+"tumor_only": 1.6130136020787718
+},
+"probs": {
+"other_tissue": 0.5089609409460191,
+"present": 0.08078972822001239,
+"structure_without_tumor": 0.3542707888165263,
+"tumor_only": 0.05597854201744229
+},
+"top": "other_tissue"
+}
+],
+"vascular": [
+{
+"cached": false,
+"logits": {
+"other_tissue": 0.5674157480845301,
+"present": 3.264714912457163,
+"structure_without_tumor": 0.43612172818909456,
+"tumor_only": 3.7198328804870178
+},
+"probs": {
+"other_tissue": 0.02493199965754107,
+"present": 0.36998085815490794,
+"structure_without_tumor": 0.021864363747609007,
+"tumor_only": 0.583222778439942
+},
+"top": "tumor_only"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 1.4556952390489124,
+"present": 0.6302097219353748,
+"structure_without_tumor": 2.708302897709781,
+"tumor_only": 1.3794284689085763
+},
+"probs": {
+"other_tissue": 0.17053067216948897,
+"present": 0.07469623272855275,
+"structure_without_tumor": 0.596764661974629,
+"tumor_only": 0.15800843312732932
+},
+"top": "structure_without_tumor"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 1.0134523518951148,
+"present": 3.7378687702339155,
+"structure_without_tumor": 0.8526778729365988,
+"tumor_only": 3.5367998800754474
+},
+"probs": {
+"other_tissue": 0.03381889523041863,
+"present": 0.5156540501125776,
+"structure_without_tumor": 0.028796250791498293,
+"tumor_only": 0.42173080386550543
+},
+"top": "present"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 3.219398928844865,
+"present": 3.062187854181996,
+"structure_without_tumor": 0.2601218378616475,
+"tumor_only": 3.5254583075915757
+},
+"probs": {
+"other_tissue": 0.30633097221152794,
+"present": 0.2617670670637291,
+"structure_without_tumor": 0.015885218694510237,
+"tumor_only": 0.41601674203023276
+},
+"top": "tumor_only"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 0.0595295464712111,
+"present": 0.4397475981561898,
+"structure_without_tumor": 1.6862314752478287,
+"tumor_only": 2.182226072682504
+},
+"probs": {
+"other_tissue": 0.06288000779687768,
+"present": 0.09196851808897905,
+"structure_without_tumor": 0.3198749700641011,
+"tumor_only": 0.5252765040500421
+},
+"top": "tumor_only"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 2.9228832079698566,
+"present": 3.4427635337569438,
+"structure_without_tumor": 1.579329584797,
+"tumor_only": 3.5624987818299996
+},
+"probs": {
+"other_tissue": 0.20667582985773253,
+"present": 0.3475928599540422,
+"structure_without_tumor": 0.05392520011396137,
+"tumor_only": 0.39180611007426386
+},
+"top": "tumor_only"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 2.9816562522444876,
+"present": 1.668674091617709,
+"structure_without_tumor": 1.087051217976285,
+"tumor_only": 0.9296820717860503
+},
+"probs": {
+"other_tissue": 0.6460468605329838,
+"present": 0.1737973351829893,
+"structure_without_tumor": 0.09715105219701406,
+"tumor_only": 0.0830047520870129
+},
+"top": "other_tissue"
+},
+{
+"cached": false,
+"logits": {
+"other_tissue": 3.820416439796474,
+"present": 1.9798949944910404,
+"structure_without_tumor": 3.458106723910971,
+"tumor_only": 1.6130136020787718
+},
+"probs": {
+"other_tissue": 0.5089609409460191,
+"present": 0.08078972822001239,
+"structure_without_tumor": 0.3542707888165263,
+"tumor_only": 0.05597854201744229
+},
+"top": "other_tissue"
+}
+]
+}
+}
+},
+"qid": "hancock_004_q01"
+}
+}
+}

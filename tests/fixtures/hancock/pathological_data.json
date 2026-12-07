@@ -1,0 +1,2 @@
+[{"patient_id": "001", "primary_tumor_site": "Oropharynx", "pT_stage": "pT2", "histologic_type": "SCC_Basaloid", "perineural_invasion_Pn": "no"},
+ {"patient_id": "002", "primary_tumor_site": "Larynx", "pT_stage": "pT3", "histologic_type": "SCC_Conventional-Keratinizing", "perineural_invasion_Pn": "yes"}]

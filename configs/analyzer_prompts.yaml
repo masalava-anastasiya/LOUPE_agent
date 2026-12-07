@@ -1,0 +1,15 @@
+# Analyzer prompt templates (tools.analyzer_prompt_mode: legacy | neutral). `legacy` appends
+# loupe.agent.toolbox.ANALYZER_SUFFIX unchanged; `neutral` wraps the question in `neutral_template` and parses
+# the last FINAL line into a verdict (present / absent / undetermined / unparsed).
+neutral_template: "{question}\n\nFirst describe the relevant features you see in at most three sentences. Then write a last line that is exactly one of: FINAL: PRESENT / FINAL: ABSENT / FINAL: CANNOT DETERMINE."
+
+# Polarity check (finding given): both fixed questions are asked (each wrapped in neutral_template) and combined:
+# present only if positive = PRESENT and negative = ABSENT; absent if positive = ABSENT and negative = PRESENT;
+# otherwise undetermined. Counts as one tool call.
+polarity:
+  positive: "Is there {finding_text} in this field?"
+  negative: "Is this field free of {finding_text}?"
+  finding_text:
+    perineural: perineural invasion
+    vascular: vascular invasion
+    lymphovascular: lymphovascular invasion

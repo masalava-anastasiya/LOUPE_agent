@@ -1,0 +1,14 @@
+# Task 09 FROZEN configuration (selected on the 22 dev questions by the rule pre-declared in
+# configs/conch_prompts.yaml: best dev accuracy per question type; ties -> earlier-listed rule, lower magnification).
+# Dev results (outputs/conch/dev/grid_summary.json): Q0 6/11 (tie among 5 configs -> 10x mean_prob),
+# Q1 8/11 (tie top3_mean_prob0.5 vs frac_argmax_present0.25 at 20x -> top3_mean_prob listed first).
+conch_direct:
+  q0_magnification: 10
+  q1_magnification: 20
+  top_k: 8
+  q0_rule: mean_prob
+  q1_rule: top3_mean_prob
+  q1_threshold: 0.5
+agent_conch:
+  variant: agent_conch          # full agent tools + classify_crop; budgets/models/decoding as Task 05
+  planner_prompt_change: "tool line for classify_crop + one usage line (CONCH_USAGE in hnagent/agent/planner.py)"

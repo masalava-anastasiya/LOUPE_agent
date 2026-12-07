@@ -1,0 +1,70 @@
+# CONCH zero-shot prompt sets and the PRE-LISTED dev-set configuration grid (Task 09, step 2).
+# Written before any CONCH result on any question. Candidate texts come only from option text and
+# general pathology terminology, never from a question's ground truth.
+# Templates: the 22 official CONCH zero-shot templates (hnagent.tools.conch_classifier.CONCH_TEMPLATES).
+
+q0_histologic_type:
+  # Each option is mapped to ONE class by the first matching rule (regex on lowercased option text).
+  # Synonyms of a class are averaged (CONCH protocol). Options matching no rule use their own text.
+  subtype_rules:
+    - match: "basaloid"
+      synonyms: ["basaloid squamous cell carcinoma", "basaloid squamous carcinoma", "basaloid carcinoma"]
+    - match: "sarcomatoid|spindle"
+      synonyms: ["sarcomatoid squamous cell carcinoma", "spindle cell carcinoma", "squamous cell carcinoma with sarcomatoid features"]
+    - match: "non-?keratiniz"
+      synonyms: ["non-keratinizing squamous cell carcinoma", "squamous cell carcinoma without keratinization", "nonkeratinizing squamous carcinoma"]
+    - match: "keratiniz"
+      synonyms: ["keratinizing squamous cell carcinoma", "squamous cell carcinoma with keratinization", "keratinizing squamous carcinoma with keratin pearls"]
+    - match: "acantholytic"
+      synonyms: ["acantholytic squamous cell carcinoma"]
+    - match: "lymphoepithelial|undifferentiated"
+      synonyms: ["undifferentiated carcinoma", "lymphoepithelial carcinoma"]
+    - match: "squamous|\\bscc\\b"
+      synonyms: ["squamous cell carcinoma"]
+  # other options (adenocarcinoma, lymphoma, small cell ...) -> [normalised option text]
+  strip_suffixes: [", nos", " (nos)"]
+
+q1_invasion:
+  # Invasion types asked about are detected from the question STEM; each detected type is scored
+  # separately with a contrastive 4-class set (softmax over classes). "present" is the class of interest.
+  stem_types:
+    perineural: "perineural|\\bpn\\b|nerve"
+    lymphovascular: "lymphovascular|\\blvi\\b|\\bl or v\\b|lymphatic"
+    vascular: "(?<!lympho)vascular|\\bl or v\\b"
+  classes:
+    perineural:
+      present: ["tumor cells invading a nerve", "perineural invasion by carcinoma", "carcinoma surrounding a peripheral nerve"]
+      structure_without_tumor: ["a peripheral nerve without tumor", "a benign nerve bundle", "normal nerve fascicles"]
+      tumor_only: ["squamous cell carcinoma without nerves", "sheets of carcinoma cells", "tumor nests in desmoplastic stroma"]
+      other_tissue: ["normal stroma", "skeletal muscle", "adipose tissue", "salivary gland tissue", "lymphoid tissue"]
+    vascular:
+      present: ["tumor cells within a blood vessel", "vascular invasion by carcinoma", "a tumor embolus in a vein"]
+      structure_without_tumor: ["a blood vessel without tumor cells", "normal blood vessels with red blood cells", "an artery and a vein"]
+      tumor_only: ["squamous cell carcinoma without vessels", "sheets of carcinoma cells", "tumor nests in desmoplastic stroma"]
+      other_tissue: ["normal stroma", "skeletal muscle", "adipose tissue", "salivary gland tissue", "lymphoid tissue"]
+    lymphovascular:
+      present: ["tumor cells within a lymphatic vessel", "lymphovascular invasion by carcinoma", "tumor emboli in lymphovascular spaces"]
+      structure_without_tumor: ["an empty lymphatic vessel", "a lymphatic vessel without tumor cells", "normal lymphovascular spaces"]
+      tumor_only: ["squamous cell carcinoma without vessels", "sheets of carcinoma cells", "tumor nests in desmoplastic stroma"]
+      other_tissue: ["normal stroma", "skeletal muscle", "adipose tissue", "salivary gland tissue", "lymphoid tissue"]
+  # (hedge_words amended on the dev questions' OPTION TEXT only, before any CONCH result; see results/09)
+  # Mapping per-type decisions -> option letter (rule-based, deterministic; see hnagent.baselines.conch_direct):
+  # each option asserts present/absent/unspecified per stem type; pick the option agreeing with the most
+  # decisions; ties -> option without hedge/degree/location qualifiers -> earliest letter.
+  hedge_words: "equivocal|cannot be|cannot|possibl|suggestive|further staining|not definitive|only|instead|limited to|suspicion|indeterminate|inconclusive|perinodal|lymph node|nodal|metasta|resection margin|confined|poor tissue"
+  degree_words: "extensive|minimal|mild|significant|focal|small vessels|margins|tumor center|invasive front|peritumoral"
+
+# Crops: the existing localizer, same 8x8 grid, top-K tissue cells by tissue fraction, out_size 896.
+crop_grid:
+  top_k_cells: [8]
+  magnifications: [10, 20]
+
+# Aggregation rules, listed BEFORE seeing dev results. Selection: highest dev accuracy per question type;
+# ties broken by the order listed (first wins) and the lower magnification.
+aggregation_grid:
+  q0: [mean_prob, mean_logit, majority_vote]
+  q1:
+    - {rule: max_prob, threshold: 0.5}
+    - {rule: max_prob, threshold: 0.7}
+    - {rule: top3_mean_prob, threshold: 0.5}
+    - {rule: frac_argmax_present, threshold: 0.25}

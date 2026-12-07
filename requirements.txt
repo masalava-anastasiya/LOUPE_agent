@@ -1,0 +1,22 @@
+# Pinned versions (Python 3.11, macOS arm64 and a GCP Deep Learning VM with CUDA).
+# On a GCP Deep Learning VM, keep the image's preinstalled CUDA torch build if it works
+# (install with: pip install -r requirements.txt --no-deps for torch, or drop the torch line).
+torch==2.15.0
+transformers==5.23.0
+accelerate==1.16.0
+huggingface_hub==2.4.0
+google-genai==3.6.1
+openslide-python==1.4.7
+openslide-bin==4.0.1.2      # bundles libopenslide 4.0.1 (no system package needed)
+pillow==13.0.0
+numpy==2.4.6
+pandas==3.1.1
+pyyaml==6.0.3
+python-dotenv==1.2.4
+jinja2>=3.1.6               # transformers chat templates; DLVM image ships 3.1.2
+matplotlib==3.11.2
+scipy==1.17.1
+statsmodels==0.15.0
+pytest==9.2.0
+tifffile==2026.3.3        # tests: write tiled pyramidal TIFFs (Pillow can't)
+ruff==0.17.6

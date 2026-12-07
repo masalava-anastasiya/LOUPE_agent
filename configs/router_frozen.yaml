@@ -1,0 +1,18 @@
+# Written by scripts/fit_router.py (selected on dev only). Do not edit by hand.
+rule:
+  family: conch_only
+  tau: 0.7
+  m: 1
+selected_on: dev
+dev_correct: 15
+dev_n: 22
+dev_invasion_correct: 9
+dev_invasion_n: 11
+analyzer: lingshu_7b
+grid_file: configs/router_grid.yaml
+grid_sha256: b2020357aaf3a8c87033869ebdc04a1f982150e4499c49f5b7af03b2e6da7a16
+selection: highest dev accuracy over all dev questions; ties -> the rule enumerated
+  first
+n_rules: 75
+utc: '2026-12-06T03:17:56Z'
+mock: false

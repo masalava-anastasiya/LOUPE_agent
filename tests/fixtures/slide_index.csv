@@ -1,0 +1,4 @@
+archive,member,filename,kind,patient_id,file_size,compress_size,header_offset,crc,compress_type
+WSI_PrimaryTumor_Larynx,WSI_PrimaryTumor_Larynx/PrimaryTumor_HE_002.svs,PrimaryTumor_HE_002.svs,PrimaryTumor_HE,002,100,90,0,1,8
+WSI_LymphNode,WSI_LymphNode/LymphNode_HE_002.svs,LymphNode_HE_002.svs,LymphNode_HE,002,50,45,200,2,8
+TMA_TumorCenter,TMA_TumorCenter/TumorCenter_CD3_block1.svs,TumorCenter_CD3_block1.svs,TMA_TumorCenter,,10,9,400,3,8

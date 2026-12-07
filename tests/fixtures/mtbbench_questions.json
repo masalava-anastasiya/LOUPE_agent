@@ -1,0 +1,8 @@
+{"001": [
+  {"context": "A 61-year-old smoker ..."},
+  {"file_paths": ["data/hancock/cases/001/PrimaryTumor_HE_001.jpg"]},
+  {"question": "What is the histologic type?\nA) Adenocarcinoma  \nB) SCC, basaloid  \nC) Lymphoma", "answer": "B) SCC, basaloid"},
+  {"question": "Is there perineural invasion?\nA) Yes\nB) No", "answer": "**B) No**"},
+  {"context": "Preoperative blood tests ..."},
+  {"question": "Which value is abnormal? (no options)", "answer": "Hemoglobin"}
+]}

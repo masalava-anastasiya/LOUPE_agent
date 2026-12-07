@@ -1,0 +1,2 @@
+[{"group": "Hematology", "LOINC_name": "Hgb", "analyte_name": "Hemoglobin", "unit": "g/dL", "normal_male_min": 13.5, "normal_male_max": 17.5, "normal_female_min": 12.0, "normal_female_max": 15.5},
+ {"group": "Hematology", "LOINC_name": "WBC", "analyte_name": "Leukocytes", "unit": "10^9/L", "normal_male_min": 4.0, "normal_male_max": 10.0, "normal_female_min": 4.0, "normal_female_max": 10.0}]

@@ -1,0 +1,2 @@
+[{"patient_id": "001", "age_at_initial_diagnosis": 61, "sex": "male", "smoking_status": "smoker"},
+ {"patient_id": "002", "age_at_initial_diagnosis": 55, "sex": "female", "smoking_status": "non-smoker"}]

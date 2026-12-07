@@ -1,0 +1,28 @@
+# Wording for coded HANCOCK record values, used only when tools.humanize_record_codes is true
+# (default false; true in the routed presets and record_only). Format: field -> {raw value: shown value}; values not
+# listed are returned unchanged. Every shown value keeps the raw code ("recorded as ...").
+# Source: the official HANCOCK data dictionary, DataDictionary_pathological.csv in DataSplits_DataDictionaries.zip
+# (https://data.fau.de/public/24/87/322108724/DataSplits_DataDictionaries.zip; checked 2026-12-05). Where the
+# dictionary does not define a code, the wording stays neutral.
+grading:
+  # Dictionary (field grading_hpv): "Tumor grading, HPV-positive oropharyngeal carcinoma was not graded"; values
+  # G1, G2, G3, HPV_OSCC. In this release the value is spelled hpv_association_p16; it occurs exactly for the 141
+  # records with hpv_association_p16 = positive, all oropharynx.
+  hpv_association_p16: "not graded (HPV-positive oropharyngeal carcinoma; recorded as hpv_association_p16)"
+hpv_association_p16:
+  # Dictionary: "HPV status as indicated by p16 positivity (=aberrant overexpression), only patients with
+  # HPV-positive oropharyngeal carcinoma were tested". The data has tested negatives (191), so the testing rule
+  # is unclear; kept neutral.
+  not_tested: "not tested (recorded as not_tested)"
+primary_tumor_site:
+  Oral_Cavity: "oral cavity (recorded as Oral_Cavity)"
+  CUP: "cancer of unknown primary (recorded as CUP)"     # dictionary: "CUP (cancer of unknown primary)"
+pT_stage:
+  TX: "unknown (recorded as TX)"                          # dictionary: "with unknown stage TX"
+pN_stage:
+  NX: "unknown (recorded as NX)"                          # dictionary: "with unknown stage NX"
+resection_status:
+  RX: "unknown (recorded as RX)"                          # dictionary: "with unknown status RX"
+# Left unchanged: resection_status_carcinoma_in_situ "CIS Absent" / Ris0 / Ris1 (the dictionary only says
+# "Resection status for carcinoma in situ"), pTis, closest_resection_margin_in_cm "<0.1" (dictionary: distances
+# below 0.1 cm), positive / negative p16, all G1-G3 and stage values.

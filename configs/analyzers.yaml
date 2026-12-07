@@ -1,0 +1,87 @@
+# Image-analyzer registry (name -> model and generation settings), used by loupe.tools.factory.build_analyzer.
+# Loading code follows each model card (read 2026-12-05); see loupe/tools/image_analyzer.py for the per-family loaders.
+# Fields:
+#   model_id, family (loader), dtype, system_prompt (null = no system turn)
+#   min_pixels / max_pixels   passed to AutoProcessor.from_pretrained (Qwen-VL image processors); null = processor default
+#   thinking                  model writes <think>...</think> before the answer; the answer is the text after </think>
+#   think_budget / answer_budget   max_new_tokens = think_budget + answer_budget when thinking (else answer_budget)
+#   generation                do_sample (+ temperature / top_p / top_k when sampling); sampling is seeded per call
+#                             from the analyzer cache key, so reruns are deterministic
+# Scripts override answer_budget (run_baseline --max-new-tokens; agent.analyzer_max_new_tokens), never think_budget.
+
+medgemma_4b:
+  # Original configuration. Its `params` dict (and therefore every analyzer cache key) is byte-identical to the
+  # original MedGemmaAnalyzer; tests/test_old_variants_snapshot.py checks this.
+  model_id: google/medgemma-4b-it
+  family: gemma3
+  dtype: bfloat16
+  system_prompt: "You are an expert pathologist."
+  min_pixels: null
+  max_pixels: null
+  thinking: false
+  answer_budget: 256
+  generation: {do_sample: false}
+
+qwen3vl_8b:
+  # Card: Qwen3VLForConditionalGeneration + AutoProcessor, messages [{"type": "image"}, {"type": "text"}],
+  # apply_chat_template(tokenize=True, add_generation_prompt=True, return_dict=True, return_tensors="pt").
+  # The card gives no system prompt and no pixel limits; we use MedGemma's system prompt and OctoMed's 262144
+  # pixels (512x512) so the two Qwen3-VL models see identical inputs. The card's recommended VL sampling
+  # (top_p 0.8, top_k 20, temperature 0.7, presence_penalty 1.5) is NOT used: greedy, like MedGemma.
+  model_id: Qwen/Qwen3-VL-8B-Instruct
+  family: qwen3_vl
+  patch_embed: linear       # vision patch Conv3d computed as the equivalent matmul (bf16 Conv3d is ~10 s/image on torch 2.9 + L4)
+  dtype: bfloat16
+  system_prompt: "You are an expert pathologist."
+  min_pixels: 262144
+  max_pixels: 262144
+  thinking: false
+  answer_budget: 256
+  generation: {do_sample: false}
+
+octomed_8b:
+  # Card: fine-tuned from Qwen3-VL-8B-Instruct; Qwen3VLForConditionalGeneration, bfloat16; min_pixels = max_pixels =
+  # 262144 passed to AutoProcessor.from_pretrained; default system prompt "You are a helpful assistant.";
+  # reasons in <think>...</think> then answers (multiple choice: last \boxed{}); sampling temperature 0.6, top_p 0.95.
+  # The card's example uses qwen_vl_utils.process_vision_info; we let the processor resize instead (one resize to
+  # 512x512 rather than two), to avoid an extra dependency.
+  model_id: OctoMed/OctoMed-8B
+  family: qwen3_vl
+  patch_embed: linear       # vision patch Conv3d computed as the equivalent matmul (bf16 Conv3d is ~10 s/image on torch 2.9 + L4)
+  dtype: bfloat16
+  system_prompt: "You are a helpful assistant."
+  min_pixels: 262144
+  max_pixels: 262144
+  thinking: true
+  think_budget: 4096
+  answer_budget: 256
+  generation: {do_sample: true, temperature: 0.6, top_p: 0.95}
+
+lingshu_7b:
+  # Card: Qwen2_5_VLForConditionalGeneration (transformers 4.52.1 recommended; loads with 5.23), bfloat16,
+  # no system prompt in the example (we use MedGemma's), no pixel limits (processor default: 896 px crops stay 896x896).
+  # The card's example uses process_vision_info; for our <=1024 px images it resizes to the same multiple of 28 as the processor.
+  model_id: lingshu-medical-mllm/Lingshu-7B
+  family: qwen2_5_vl
+  patch_embed: linear       # vision patch Conv3d computed as the equivalent matmul (bf16 Conv3d is ~10 s/image on torch 2.9 + L4)
+  dtype: bfloat16
+  system_prompt: "You are an expert pathologist."
+  min_pixels: null
+  max_pixels: null
+  thinking: false
+  answer_budget: 256
+  generation: {do_sample: false}
+
+lingshu_i_8b:
+  # Optional. Card: built on InternVL3; transformers snippet AutoProcessor + AutoModelForMultimodalLM (no remote code).
+  # config.json: architectures [InternVLForConditionalGeneration], model_type internvl (native transformers format,
+  # written with 4.52.4). Its processor loads with transformers 5.23 (dynamic 448 px tiles); weights untested.
+  model_id: lingshu-medical-mllm/Lingshu-I-8B
+  family: internvl
+  dtype: bfloat16
+  system_prompt: "You are an expert pathologist."
+  min_pixels: null
+  max_pixels: null
+  thinking: false
+  answer_budget: 256
+  generation: {do_sample: false}

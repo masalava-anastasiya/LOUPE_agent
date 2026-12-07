@@ -1,0 +1,15 @@
+# Annotations of subset questions. Used only for sensitivity
+# analyses / stratification; the primary metric always uses the official MTBBench letter.
+#
+# ambiguous: a second option is ALSO true given the HANCOCK pathology labels.
+ambiguous:
+  hancock_104_q01: "GT B 'No LVI'; F 'No, neither lymphatic nor vascular invasion' is also true (L=no, V=no)."
+  hancock_225_q01: "GT A 'Yes, Pn present'; E 'Yes, but with no associated LVI' is also true (Pn=yes, L=no)."
+# degree_dependent: correct option depends on extent ('focal' vs 'extensive') not recorded in HANCOCK labels.
+degree_dependent:
+  hancock_250_q01: "GT B 'focal Pn'; A 'extensive Pn' differs only in extent (Pn=yes)."
+# Q0 difficulty: 'single_scc_option' questions have exactly one squamous-cell-carcinoma option, so
+# recognising SCC suffices; the rest require choosing the SCC subtype. Computed from option text
+# by scripts/run_baseline.py (regex /squamous|SCC/), listed here for the record.
+single_scc_option: [hancock_296_q00, hancock_476_q00, hancock_121_q00, hancock_698_q00, hancock_403_q00,
+                    hancock_761_q00]

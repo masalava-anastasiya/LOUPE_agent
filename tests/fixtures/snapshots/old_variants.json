@@ -1,0 +1,889 @@
+{
+ "analyzer_suffix": "\n\nAnswer concisely in at most three sentences.",
+ "declarations": {
+  "agent": {
+   "ABC": [
+    {
+     "description": "Retrieve structured clinical data for the patient: demographics, pathology report fields (site, pT/pN stage, grade, p16, margins, lymph nodes), treatment, and pre-treatment blood values flagged L/N/H. Fields that would directly reveal the answer are withheld (listed in withheld_fields). Use it for clinical context; it does not replace examining the slide.",
+     "name": "get_patient_record",
+     "parameters": {
+      "properties": {
+       "fields": {
+        "description": "Field groups to return (default all).",
+        "items": {
+         "enum": [
+          "demographics",
+          "pathology",
+          "treatment",
+          "blood",
+          "all"
+         ],
+         "type": "string"
+        },
+        "type": "array"
+       },
+       "patient_id": {
+        "description": "The patient id given in the task.",
+        "type": "string"
+       }
+      },
+      "required": [
+       "patient_id"
+      ],
+      "type": "object"
+     }
+    },
+    {
+     "description": "Open the patient's H&E whole-slide image. Returns its size, native magnification and an 8x8 grid (cells A1..H8; rows A-H top to bottom, columns 1-8 left to right) with the cells that contain tissue and their tissue fraction. Call this first. Afterwards the image id 'thumbnail' (the whole slide at very low magnification) can be passed to analyze_image.",
+     "name": "open_slide",
+     "parameters": {
+      "properties": {
+       "slide_id": {
+        "description": "The slide id given in the task.",
+        "type": "string"
+       }
+      },
+      "required": [
+       "slide_id"
+      ],
+      "type": "object"
+     }
+    },
+    {
+     "description": "Zoom into one grid cell and register the view as an image for analyze_image (returns its image id). Without magnification: the whole cell at low power (~5x), good for architecture and locating tumor. magnification=10: 0.9 mm field (architecture, tumor-stroma interface, nerves and vessels near tumor). magnification=20: 0.45 mm field (cell morphology, keratinization, tumor in or around nerves/vessels). magnification=40: 0.22 mm field (nuclear detail). Only cells listed as tissue cells are useful; the field is centred on the tissue inside the cell.",
+     "name": "get_crop",
+     "parameters": {
+      "properties": {
+       "cell_id": {
+        "description": "Grid cell such as 'C4'.",
+        "type": "string"
+       },
+       "magnification": {
+        "description": "Optional: 5, 10, 20 or 40.",
+        "type": "number"
+       },
+       "slide_id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "slide_id",
+       "cell_id"
+      ],
+      "type": "object"
+     }
+    },
+    {
+     "description": "Ask the pathology vision model (MedGemma) one specific question about one registered image ('thumbnail' or an image id returned by get_crop). Returns a short text answer. Ask focused visual questions (e.g. 'Are there keratin pearls?', 'Is tumor present inside or around a nerve?'), one finding at a time. The model can be wrong; corroborate important findings in more than one image.",
+     "name": "analyze_image",
+     "parameters": {
+      "properties": {
+       "image_id": {
+        "description": "'thumbnail' or an image id from get_crop.",
+        "type": "string"
+       },
+       "question": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "image_id",
+       "question"
+      ],
+      "type": "object"
+     }
+    },
+    {
+     "description": "Submit the final answer exactly once, with the evidence it is based on.",
+     "name": "submit_answer",
+     "parameters": {
+      "properties": {
+       "answer": {
+        "description": "The letter of the single best option.",
+        "enum": [
+         "A",
+         "B",
+         "C"
+        ],
+        "type": "string"
+       },
+       "evidence": {
+        "description": "Short items, each citing an image id (e.g. 'C4_20x_896: ...') or a record field, that support the answer.",
+        "items": {
+         "type": "string"
+        },
+        "type": "array"
+       },
+       "rationale": {
+        "description": "One or two sentences.",
+        "type": "string"
+       }
+      },
+      "required": [
+       "answer",
+       "evidence"
+      ],
+      "type": "object"
+     }
+    }
+   ],
+   "ABCDE": [
+    {
+     "description": "Retrieve structured clinical data for the patient: demographics, pathology report fields (site, pT/pN stage, grade, p16, margins, lymph nodes), treatment, and pre-treatment blood values flagged L/N/H. Fields that would directly reveal the answer are withheld (listed in withheld_fields). Use it for clinical context; it does not replace examining the slide.",
+     "name": "get_patient_record",
+     "parameters": {
+      "properties": {
+       "fields": {
+        "description": "Field groups to return (default all).",
+        "items": {
+         "enum": [
+          "demographics",
+          "pathology",
+          "treatment",
+          "blood",
+          "all"
+         ],
+         "type": "string"
+        },
+        "type": "array"
+       },
+       "patient_id": {
+        "description": "The patient id given in the task.",
+        "type": "string"
+       }
+      },
+      "required": [
+       "patient_id"
+      ],
+      "type": "object"
+     }
+    },
+    {
+     "description": "Open the patient's H&E whole-slide image. Returns its size, native magnification and an 8x8 grid (cells A1..H8; rows A-H top to bottom, columns 1-8 left to right) with the cells that contain tissue and their tissue fraction. Call this first. Afterwards the image id 'thumbnail' (the whole slide at very low magnification) can be passed to analyze_image.",
+     "name": "open_slide",
+     "parameters": {
+      "properties": {
+       "slide_id": {
+        "description": "The slide id given in the task.",
+        "type": "string"
+       }
+      },
+      "required": [
+       "slide_id"
+      ],
+      "type": "object"
+     }
+    },
+    {
+     "description": "Zoom into one grid cell and register the view as an image for analyze_image (returns its image id). Without magnification: the whole cell at low power (~5x), good for architecture and locating tumor. magnification=10: 0.9 mm field (architecture, tumor-stroma interface, nerves and vessels near tumor). magnification=20: 0.45 mm field (cell morphology, keratinization, tumor in or around nerves/vessels). magnification=40: 0.22 mm field (nuclear detail). Only cells listed as tissue cells are useful; the field is centred on the tissue inside the cell.",
+     "name": "get_crop",
+     "parameters": {
+      "properties": {
+       "cell_id": {
+        "description": "Grid cell such as 'C4'.",
+        "type": "string"
+       },
+       "magnification": {
+        "description": "Optional: 5, 10, 20 or 40.",
+        "type": "number"
+       },
+       "slide_id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "slide_id",
+       "cell_id"
+      ],
+      "type": "object"
+     }
+    },
+    {
+     "description": "Ask the pathology vision model (MedGemma) one specific question about one registered image ('thumbnail' or an image id returned by get_crop). Returns a short text answer. Ask focused visual questions (e.g. 'Are there keratin pearls?', 'Is tumor present inside or around a nerve?'), one finding at a time. The model can be wrong; corroborate important findings in more than one image.",
+     "name": "analyze_image",
+     "parameters": {
+      "properties": {
+       "image_id": {
+        "description": "'thumbnail' or an image id from get_crop.",
+        "type": "string"
+       },
+       "question": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "image_id",
+       "question"
+      ],
+      "type": "object"
+     }
+    },
+    {
+     "description": "Submit the final answer exactly once, with the evidence it is based on.",
+     "name": "submit_answer",
+     "parameters": {
+      "properties": {
+       "answer": {
+        "description": "The letter of the single best option.",
+        "enum": [
+         "A",
+         "B",
+         "C",
+         "D",
+         "E"
+        ],
+        "type": "string"
+       },
+       "evidence": {
+        "description": "Short items, each citing an image id (e.g. 'C4_20x_896: ...') or a record field, that support the answer.",
+        "items": {
+         "type": "string"
+        },
+        "type": "array"
+       },
+       "rationale": {
+        "description": "One or two sentences.",
+        "type": "string"
+       }
+      },
+      "required": [
+       "answer",
+       "evidence"
+      ],
+      "type": "object"
+     }
+    }
+   ]
+  },
+  "agent_conch": {
+   "ABC": [
+    {
+     "description": "Retrieve structured clinical data for the patient: demographics, pathology report fields (site, pT/pN stage, grade, p16, margins, lymph nodes), treatment, and pre-treatment blood values flagged L/N/H. Fields that would directly reveal the answer are withheld (listed in withheld_fields). Use it for clinical context; it does not replace examining the slide.",
+     "name": "get_patient_record",
+     "parameters": {
+      "properties": {
+       "fields": {
+        "description": "Field groups to return (default all).",
+        "items": {
+         "enum": [
+          "demographics",
+          "pathology",
+          "treatment",
+          "blood",
+          "all"
+         ],
+         "type": "string"
+        },
+        "type": "array"
+       },
+       "patient_id": {
+        "description": "The patient id given in the task.",
+        "type": "string"
+       }
+      },
+      "required": [
+       "patient_id"
+      ],
+      "type": "object"
+     }
+    },
+    {
+     "description": "Open the patient's H&E whole-slide image. Returns its size, native magnification and an 8x8 grid (cells A1..H8; rows A-H top to bottom, columns 1-8 left to right) with the cells that contain tissue and their tissue fraction. Call this first. Afterwards the image id 'thumbnail' (the whole slide at very low magnification) can be passed to analyze_image.",
+     "name": "open_slide",
+     "parameters": {
+      "properties": {
+       "slide_id": {
+        "description": "The slide id given in the task.",
+        "type": "string"
+       }
+      },
+      "required": [
+       "slide_id"
+      ],
+      "type": "object"
+     }
+    },
+    {
+     "description": "Zoom into one grid cell and register the view as an image for analyze_image (returns its image id). Without magnification: the whole cell at low power (~5x), good for architecture and locating tumor. magnification=10: 0.9 mm field (architecture, tumor-stroma interface, nerves and vessels near tumor). magnification=20: 0.45 mm field (cell morphology, keratinization, tumor in or around nerves/vessels). magnification=40: 0.22 mm field (nuclear detail). Only cells listed as tissue cells are useful; the field is centred on the tissue inside the cell.",
+     "name": "get_crop",
+     "parameters": {
+      "properties": {
+       "cell_id": {
+        "description": "Grid cell such as 'C4'.",
+        "type": "string"
+       },
+       "magnification": {
+        "description": "Optional: 5, 10, 20 or 40.",
+        "type": "number"
+       },
+       "slide_id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "slide_id",
+       "cell_id"
+      ],
+      "type": "object"
+     }
+    },
+    {
+     "description": "Ask the pathology vision model (MedGemma) one specific question about one registered image ('thumbnail' or an image id returned by get_crop). Returns a short text answer. Ask focused visual questions (e.g. 'Are there keratin pearls?', 'Is tumor present inside or around a nerve?'), one finding at a time. The model can be wrong; corroborate important findings in more than one image.",
+     "name": "analyze_image",
+     "parameters": {
+      "properties": {
+       "image_id": {
+        "description": "'thumbnail' or an image id from get_crop.",
+        "type": "string"
+       },
+       "question": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "image_id",
+       "question"
+      ],
+      "type": "object"
+     }
+    },
+    {
+     "description": "Score one registered image ('thumbnail' or an image id from get_crop) against 2-8 explicit candidate descriptions with CONCH, a pathology image-text model. Returns a probability per candidate (they sum to 1) and the top candidate. It forces a choice between the alternatives you give; it does not explain. Write candidates as short histology descriptions, e.g. ['tumor cells invading a nerve', 'a nerve without tumor', 'tumor without nerves', 'normal stroma'].",
+     "name": "classify_crop",
+     "parameters": {
+      "properties": {
+       "candidates": {
+        "description": "2 to 8 distinct candidate descriptions.",
+        "items": {
+         "type": "string"
+        },
+        "type": "array"
+       },
+       "image_id": {
+        "description": "'thumbnail' or an image id from get_crop.",
+        "type": "string"
+       }
+      },
+      "required": [
+       "image_id",
+       "candidates"
+      ],
+      "type": "object"
+     }
+    },
+    {
+     "description": "Submit the final answer exactly once, with the evidence it is based on.",
+     "name": "submit_answer",
+     "parameters": {
+      "properties": {
+       "answer": {
+        "description": "The letter of the single best option.",
+        "enum": [
+         "A",
+         "B",
+         "C"
+        ],
+        "type": "string"
+       },
+       "evidence": {
+        "description": "Short items, each citing an image id (e.g. 'C4_20x_896: ...') or a record field, that support the answer.",
+        "items": {
+         "type": "string"
+        },
+        "type": "array"
+       },
+       "rationale": {
+        "description": "One or two sentences.",
+        "type": "string"
+       }
+      },
+      "required": [
+       "answer",
+       "evidence"
+      ],
+      "type": "object"
+     }
+    }
+   ],
+   "ABCDE": [
+    {
+     "description": "Retrieve structured clinical data for the patient: demographics, pathology report fields (site, pT/pN stage, grade, p16, margins, lymph nodes), treatment, and pre-treatment blood values flagged L/N/H. Fields that would directly reveal the answer are withheld (listed in withheld_fields). Use it for clinical context; it does not replace examining the slide.",
+     "name": "get_patient_record",
+     "parameters": {
+      "properties": {
+       "fields": {
+        "description": "Field groups to return (default all).",
+        "items": {
+         "enum": [
+          "demographics",
+          "pathology",
+          "treatment",
+          "blood",
+          "all"
+         ],
+         "type": "string"
+        },
+        "type": "array"
+       },
+       "patient_id": {
+        "description": "The patient id given in the task.",
+        "type": "string"
+       }
+      },
+      "required": [
+       "patient_id"
+      ],
+      "type": "object"
+     }
+    },
+    {
+     "description": "Open the patient's H&E whole-slide image. Returns its size, native magnification and an 8x8 grid (cells A1..H8; rows A-H top to bottom, columns 1-8 left to right) with the cells that contain tissue and their tissue fraction. Call this first. Afterwards the image id 'thumbnail' (the whole slide at very low magnification) can be passed to analyze_image.",
+     "name": "open_slide",
+     "parameters": {
+      "properties": {
+       "slide_id": {
+        "description": "The slide id given in the task.",
+        "type": "string"
+       }
+      },
+      "required": [
+       "slide_id"
+      ],
+      "type": "object"
+     }
+    },
+    {
+     "description": "Zoom into one grid cell and register the view as an image for analyze_image (returns its image id). Without magnification: the whole cell at low power (~5x), good for architecture and locating tumor. magnification=10: 0.9 mm field (architecture, tumor-stroma interface, nerves and vessels near tumor). magnification=20: 0.45 mm field (cell morphology, keratinization, tumor in or around nerves/vessels). magnification=40: 0.22 mm field (nuclear detail). Only cells listed as tissue cells are useful; the field is centred on the tissue inside the cell.",
+     "name": "get_crop",
+     "parameters": {
+      "properties": {
+       "cell_id": {
+        "description": "Grid cell such as 'C4'.",
+        "type": "string"
+       },
+       "magnification": {
+        "description": "Optional: 5, 10, 20 or 40.",
+        "type": "number"
+       },
+       "slide_id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "slide_id",
+       "cell_id"
+      ],
+      "type": "object"
+     }
+    },
+    {
+     "description": "Ask the pathology vision model (MedGemma) one specific question about one registered image ('thumbnail' or an image id returned by get_crop). Returns a short text answer. Ask focused visual questions (e.g. 'Are there keratin pearls?', 'Is tumor present inside or around a nerve?'), one finding at a time. The model can be wrong; corroborate important findings in more than one image.",
+     "name": "analyze_image",
+     "parameters": {
+      "properties": {
+       "image_id": {
+        "description": "'thumbnail' or an image id from get_crop.",
+        "type": "string"
+       },
+       "question": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "image_id",
+       "question"
+      ],
+      "type": "object"
+     }
+    },
+    {
+     "description": "Score one registered image ('thumbnail' or an image id from get_crop) against 2-8 explicit candidate descriptions with CONCH, a pathology image-text model. Returns a probability per candidate (they sum to 1) and the top candidate. It forces a choice between the alternatives you give; it does not explain. Write candidates as short histology descriptions, e.g. ['tumor cells invading a nerve', 'a nerve without tumor', 'tumor without nerves', 'normal stroma'].",
+     "name": "classify_crop",
+     "parameters": {
+      "properties": {
+       "candidates": {
+        "description": "2 to 8 distinct candidate descriptions.",
+        "items": {
+         "type": "string"
+        },
+        "type": "array"
+       },
+       "image_id": {
+        "description": "'thumbnail' or an image id from get_crop.",
+        "type": "string"
+       }
+      },
+      "required": [
+       "image_id",
+       "candidates"
+      ],
+      "type": "object"
+     }
+    },
+    {
+     "description": "Submit the final answer exactly once, with the evidence it is based on.",
+     "name": "submit_answer",
+     "parameters": {
+      "properties": {
+       "answer": {
+        "description": "The letter of the single best option.",
+        "enum": [
+         "A",
+         "B",
+         "C",
+         "D",
+         "E"
+        ],
+        "type": "string"
+       },
+       "evidence": {
+        "description": "Short items, each citing an image id (e.g. 'C4_20x_896: ...') or a record field, that support the answer.",
+        "items": {
+         "type": "string"
+        },
+        "type": "array"
+       },
+       "rationale": {
+        "description": "One or two sentences.",
+        "type": "string"
+       }
+      },
+      "required": [
+       "answer",
+       "evidence"
+      ],
+      "type": "object"
+     }
+    }
+   ]
+  },
+  "agent_no_localizer": {
+   "ABC": [
+    {
+     "description": "Retrieve structured clinical data for the patient: demographics, pathology report fields (site, pT/pN stage, grade, p16, margins, lymph nodes), treatment, and pre-treatment blood values flagged L/N/H. Fields that would directly reveal the answer are withheld (listed in withheld_fields). Use it for clinical context; it does not replace examining the slide.",
+     "name": "get_patient_record",
+     "parameters": {
+      "properties": {
+       "fields": {
+        "description": "Field groups to return (default all).",
+        "items": {
+         "enum": [
+          "demographics",
+          "pathology",
+          "treatment",
+          "blood",
+          "all"
+         ],
+         "type": "string"
+        },
+        "type": "array"
+       },
+       "patient_id": {
+        "description": "The patient id given in the task.",
+        "type": "string"
+       }
+      },
+      "required": [
+       "patient_id"
+      ],
+      "type": "object"
+     }
+    },
+    {
+     "description": "Open the patient's H&E whole-slide image. Returns its size, native magnification and an 8x8 grid (cells A1..H8; rows A-H top to bottom, columns 1-8 left to right) with the cells that contain tissue and their tissue fraction. Call this first. Afterwards the image id 'thumbnail' (the whole slide at very low magnification) can be passed to analyze_image.",
+     "name": "open_slide",
+     "parameters": {
+      "properties": {
+       "slide_id": {
+        "description": "The slide id given in the task.",
+        "type": "string"
+       }
+      },
+      "required": [
+       "slide_id"
+      ],
+      "type": "object"
+     }
+    },
+    {
+     "description": "Ask the pathology vision model (MedGemma) one specific question about one registered image ('thumbnail' or an image id returned by get_crop). Returns a short text answer. Ask focused visual questions (e.g. 'Are there keratin pearls?', 'Is tumor present inside or around a nerve?'), one finding at a time. The model can be wrong; corroborate important findings in more than one image.",
+     "name": "analyze_image",
+     "parameters": {
+      "properties": {
+       "image_id": {
+        "description": "'thumbnail' or an image id from get_crop.",
+        "type": "string"
+       },
+       "question": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "image_id",
+       "question"
+      ],
+      "type": "object"
+     }
+    },
+    {
+     "description": "Submit the final answer exactly once, with the evidence it is based on.",
+     "name": "submit_answer",
+     "parameters": {
+      "properties": {
+       "answer": {
+        "description": "The letter of the single best option.",
+        "enum": [
+         "A",
+         "B",
+         "C"
+        ],
+        "type": "string"
+       },
+       "evidence": {
+        "description": "Short items, each citing an image id (e.g. 'C4_20x_896: ...') or a record field, that support the answer.",
+        "items": {
+         "type": "string"
+        },
+        "type": "array"
+       },
+       "rationale": {
+        "description": "One or two sentences.",
+        "type": "string"
+       }
+      },
+      "required": [
+       "answer",
+       "evidence"
+      ],
+      "type": "object"
+     }
+    }
+   ],
+   "ABCDE": [
+    {
+     "description": "Retrieve structured clinical data for the patient: demographics, pathology report fields (site, pT/pN stage, grade, p16, margins, lymph nodes), treatment, and pre-treatment blood values flagged L/N/H. Fields that would directly reveal the answer are withheld (listed in withheld_fields). Use it for clinical context; it does not replace examining the slide.",
+     "name": "get_patient_record",
+     "parameters": {
+      "properties": {
+       "fields": {
+        "description": "Field groups to return (default all).",
+        "items": {
+         "enum": [
+          "demographics",
+          "pathology",
+          "treatment",
+          "blood",
+          "all"
+         ],
+         "type": "string"
+        },
+        "type": "array"
+       },
+       "patient_id": {
+        "description": "The patient id given in the task.",
+        "type": "string"
+       }
+      },
+      "required": [
+       "patient_id"
+      ],
+      "type": "object"
+     }
+    },
+    {
+     "description": "Open the patient's H&E whole-slide image. Returns its size, native magnification and an 8x8 grid (cells A1..H8; rows A-H top to bottom, columns 1-8 left to right) with the cells that contain tissue and their tissue fraction. Call this first. Afterwards the image id 'thumbnail' (the whole slide at very low magnification) can be passed to analyze_image.",
+     "name": "open_slide",
+     "parameters": {
+      "properties": {
+       "slide_id": {
+        "description": "The slide id given in the task.",
+        "type": "string"
+       }
+      },
+      "required": [
+       "slide_id"
+      ],
+      "type": "object"
+     }
+    },
+    {
+     "description": "Ask the pathology vision model (MedGemma) one specific question about one registered image ('thumbnail' or an image id returned by get_crop). Returns a short text answer. Ask focused visual questions (e.g. 'Are there keratin pearls?', 'Is tumor present inside or around a nerve?'), one finding at a time. The model can be wrong; corroborate important findings in more than one image.",
+     "name": "analyze_image",
+     "parameters": {
+      "properties": {
+       "image_id": {
+        "description": "'thumbnail' or an image id from get_crop.",
+        "type": "string"
+       },
+       "question": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "image_id",
+       "question"
+      ],
+      "type": "object"
+     }
+    },
+    {
+     "description": "Submit the final answer exactly once, with the evidence it is based on.",
+     "name": "submit_answer",
+     "parameters": {
+      "properties": {
+       "answer": {
+        "description": "The letter of the single best option.",
+        "enum": [
+         "A",
+         "B",
+         "C",
+         "D",
+         "E"
+        ],
+        "type": "string"
+       },
+       "evidence": {
+        "description": "Short items, each citing an image id (e.g. 'C4_20x_896: ...') or a record field, that support the answer.",
+        "items": {
+         "type": "string"
+        },
+        "type": "array"
+       },
+       "rationale": {
+        "description": "One or two sentences.",
+        "type": "string"
+       }
+      },
+      "required": [
+       "answer",
+       "evidence"
+      ],
+      "type": "object"
+     }
+    }
+   ]
+  }
+ },
+ "medgemma_params": {
+  "160": {
+   "do_sample": false,
+   "dtype": "bfloat16",
+   "max_new_tokens": 160,
+   "model": "google/medgemma-4b-it",
+   "system_prompt": "You are an expert pathologist."
+  },
+  "32": {
+   "do_sample": false,
+   "dtype": "bfloat16",
+   "max_new_tokens": 32,
+   "model": "google/medgemma-4b-it",
+   "system_prompt": "You are an expert pathologist."
+  },
+  "default": {
+   "do_sample": false,
+   "dtype": "bfloat16",
+   "max_new_tokens": 256,
+   "model": "google/medgemma-4b-it",
+   "system_prompt": "You are an expert pathologist."
+  }
+ },
+ "planner_cache_key": {
+  "seed0": "38908f2f38a2e4de55e2e7c26260f84102355b3c03dcd332aa199145e7c44772",
+  "seed0_force": "d48448d8a2edbe230ef56fc15a21f725515db822efa2bd59622f103cbe0dae21",
+  "seed3": "eca63a2bbabe72cc1657abb196d4100ff7327e2f88f6a3a02a10dcffba8a7f50"
+ },
+ "record_retriever": {
+  "001": {
+   "blood": [
+    {
+     "analyte": "Hemoglobin",
+     "days_before_first_treatment": null,
+     "flag": "L",
+     "unit": "g/dL",
+     "value": 13.1
+    },
+    {
+     "analyte": "Leukocytes",
+     "days_before_first_treatment": null,
+     "flag": "N",
+     "unit": "10^9/L",
+     "value": 7.2
+    }
+   ],
+   "demographics": {
+    "age_at_initial_diagnosis": 61,
+    "sex": "male",
+    "smoking_status": "smoker"
+   },
+   "pathology": {
+    "pT_stage": "pT2",
+    "primary_tumor_site": "Oropharynx"
+   },
+   "patient_id": "001",
+   "treatment": {},
+   "withheld_fields": [
+    "histologic_type",
+    "perineural_invasion_Pn"
+   ]
+  },
+  "002": {
+   "blood": [],
+   "demographics": {
+    "age_at_initial_diagnosis": 55,
+    "sex": "female",
+    "smoking_status": "non-smoker"
+   },
+   "pathology": {
+    "pT_stage": "pT3",
+    "primary_tumor_site": "Larynx"
+   },
+   "patient_id": "002",
+   "treatment": {},
+   "withheld_fields": [
+    "histologic_type",
+    "perineural_invasion_Pn"
+   ]
+  }
+ },
+ "system_prompt": {
+  "agent": {
+   "config_limits": "You are a pathology assistant agent helping a clinician answer one multiple-choice question about a head and neck cancer patient's H&E-stained primary tumor resection slide.\n\nYou cannot see images yourself. You learn about the slide and the patient only through tools:\n- open_slide: open the whole-slide image; returns a tissue grid (cells A1..H8) and registers the image id 'thumbnail'.\n- get_crop: zoom into one grid cell at a chosen magnification; returns a new image id.\n- analyze_image: ask the MedGemma pathology vision model a focused question about one image id.\n- get_patient_record: structured clinical and pathology data (answer-revealing fields are withheld).\n\nPolicy:\n- Start with open_slide, then ask analyze_image about the 'thumbnail' for an overview (where is the tumor, what does it look like at low power).\n- Then zoom into the tissue cells most relevant to the question (prefer cells with high tissue fraction; for invasion questions also look at the tumor periphery / invasive front) and ask analyze_image focused questions about each crop. Examine several different regions before concluding: a finding absent in one crop may be present elsewhere.\n- Ground every claim in tool outputs. Only cite findings that a tool output actually stated; never describe image features that no analyze_image answer reported. Prefer evidence from the tools over assumptions about what is typical for this kind of tumor. If the evidence is inconclusive, say so in the rationale and choose the option best supported by what the tools reported.\n- You may make several tool calls in the same turn (for example, two analyze_image calls) to save turns.\n- Do not repeat the same call with the same arguments.\n- Budget: at most 12 model turns and 16 tool calls for this question.\n- Finish by calling submit_answer exactly once with the option letter and a short evidence list; each evidence item must cite an image id (e.g. \"C4_20x_896: keratin pearls present\") or a record field.",
+   "default_limits": "You are a pathology assistant agent helping a clinician answer one multiple-choice question about a head and neck cancer patient's H&E-stained primary tumor resection slide.\n\nYou cannot see images yourself. You learn about the slide and the patient only through tools:\n- open_slide: open the whole-slide image; returns a tissue grid (cells A1..H8) and registers the image id 'thumbnail'.\n- get_crop: zoom into one grid cell at a chosen magnification; returns a new image id.\n- analyze_image: ask the MedGemma pathology vision model a focused question about one image id.\n- get_patient_record: structured clinical and pathology data (answer-revealing fields are withheld).\n\nPolicy:\n- Start with open_slide, then ask analyze_image about the 'thumbnail' for an overview (where is the tumor, what does it look like at low power).\n- Then zoom into the tissue cells most relevant to the question (prefer cells with high tissue fraction; for invasion questions also look at the tumor periphery / invasive front) and ask analyze_image focused questions about each crop. Examine several different regions before concluding: a finding absent in one crop may be present elsewhere.\n- Ground every claim in tool outputs. Only cite findings that a tool output actually stated; never describe image features that no analyze_image answer reported. Prefer evidence from the tools over assumptions about what is typical for this kind of tumor. If the evidence is inconclusive, say so in the rationale and choose the option best supported by what the tools reported.\n- You may make several tool calls in the same turn (for example, two analyze_image calls) to save turns.\n- Do not repeat the same call with the same arguments.\n- Budget: at most 8 model turns and 16 tool calls for this question.\n- Finish by calling submit_answer exactly once with the option letter and a short evidence list; each evidence item must cite an image id (e.g. \"C4_20x_896: keratin pearls present\") or a record field."
+  },
+  "agent_conch": {
+   "config_limits": "You are a pathology assistant agent helping a clinician answer one multiple-choice question about a head and neck cancer patient's H&E-stained primary tumor resection slide.\n\nYou cannot see images yourself. You learn about the slide and the patient only through tools:\n- open_slide: open the whole-slide image; returns a tissue grid (cells A1..H8) and registers the image id 'thumbnail'.\n- get_crop: zoom into one grid cell at a chosen magnification; returns a new image id.\n- analyze_image: ask the MedGemma pathology vision model a focused question about one image id.\n- classify_crop: score one image id against 2-8 explicit candidate descriptions with the CONCH pathology image-text model; returns probabilities.\n- get_patient_record: structured clinical and pathology data (answer-revealing fields are withheld).\n\nPolicy:\n- Start with open_slide, then ask analyze_image about the 'thumbnail' for an overview (where is the tumor, what does it look like at low power).\n- Then zoom into the tissue cells most relevant to the question (prefer cells with high tissue fraction; for invasion questions also look at the tumor periphery / invasive front) and ask analyze_image focused questions about each crop. Examine several different regions before concluding: a finding absent in one crop may be present elsewhere.\n- Use classify_crop to choose between explicit alternatives (for example the answer options, or 'tumor cells invading a nerve' vs 'a nerve without tumor'); it returns probabilities, not explanations.\n- Ground every claim in tool outputs. Only cite findings that a tool output actually stated; never describe image features that no analyze_image answer reported. Prefer evidence from the tools over assumptions about what is typical for this kind of tumor. If the evidence is inconclusive, say so in the rationale and choose the option best supported by what the tools reported.\n- You may make several tool calls in the same turn (for example, two analyze_image calls) to save turns.\n- Do not repeat the same call with the same arguments.\n- Budget: at most 12 model turns and 16 tool calls for this question.\n- Finish by calling submit_answer exactly once with the option letter and a short evidence list; each evidence item must cite an image id (e.g. \"C4_20x_896: keratin pearls present\") or a record field.",
+   "default_limits": "You are a pathology assistant agent helping a clinician answer one multiple-choice question about a head and neck cancer patient's H&E-stained primary tumor resection slide.\n\nYou cannot see images yourself. You learn about the slide and the patient only through tools:\n- open_slide: open the whole-slide image; returns a tissue grid (cells A1..H8) and registers the image id 'thumbnail'.\n- get_crop: zoom into one grid cell at a chosen magnification; returns a new image id.\n- analyze_image: ask the MedGemma pathology vision model a focused question about one image id.\n- classify_crop: score one image id against 2-8 explicit candidate descriptions with the CONCH pathology image-text model; returns probabilities.\n- get_patient_record: structured clinical and pathology data (answer-revealing fields are withheld).\n\nPolicy:\n- Start with open_slide, then ask analyze_image about the 'thumbnail' for an overview (where is the tumor, what does it look like at low power).\n- Then zoom into the tissue cells most relevant to the question (prefer cells with high tissue fraction; for invasion questions also look at the tumor periphery / invasive front) and ask analyze_image focused questions about each crop. Examine several different regions before concluding: a finding absent in one crop may be present elsewhere.\n- Use classify_crop to choose between explicit alternatives (for example the answer options, or 'tumor cells invading a nerve' vs 'a nerve without tumor'); it returns probabilities, not explanations.\n- Ground every claim in tool outputs. Only cite findings that a tool output actually stated; never describe image features that no analyze_image answer reported. Prefer evidence from the tools over assumptions about what is typical for this kind of tumor. If the evidence is inconclusive, say so in the rationale and choose the option best supported by what the tools reported.\n- You may make several tool calls in the same turn (for example, two analyze_image calls) to save turns.\n- Do not repeat the same call with the same arguments.\n- Budget: at most 8 model turns and 16 tool calls for this question.\n- Finish by calling submit_answer exactly once with the option letter and a short evidence list; each evidence item must cite an image id (e.g. \"C4_20x_896: keratin pearls present\") or a record field."
+  },
+  "agent_no_localizer": {
+   "config_limits": "You are a pathology assistant agent helping a clinician answer one multiple-choice question about a head and neck cancer patient's H&E-stained primary tumor resection slide.\n\nYou cannot see images yourself. You learn about the slide and the patient only through tools:\n- open_slide: open the whole-slide image; returns a tissue grid (cells A1..H8) and registers the image id 'thumbnail'.\n- analyze_image: ask the MedGemma pathology vision model a focused question about one image id.\n- get_patient_record: structured clinical and pathology data (answer-revealing fields are withheld).\n\nPolicy:\n- Start with open_slide, then ask analyze_image focused questions about the 'thumbnail' (the only image available). Ask several specific questions, one finding at a time.\n- Ground every claim in tool outputs. Only cite findings that a tool output actually stated; never describe image features that no analyze_image answer reported. Prefer evidence from the tools over assumptions about what is typical for this kind of tumor. If the evidence is inconclusive, say so in the rationale and choose the option best supported by what the tools reported.\n- You may make several tool calls in the same turn (for example, two analyze_image calls) to save turns.\n- Do not repeat the same call with the same arguments.\n- Budget: at most 12 model turns and 16 tool calls for this question.\n- Finish by calling submit_answer exactly once with the option letter and a short evidence list; each evidence item must cite an image id (e.g. \"thumbnail: tumor occupies most of the section\") or a record field.",
+   "default_limits": "You are a pathology assistant agent helping a clinician answer one multiple-choice question about a head and neck cancer patient's H&E-stained primary tumor resection slide.\n\nYou cannot see images yourself. You learn about the slide and the patient only through tools:\n- open_slide: open the whole-slide image; returns a tissue grid (cells A1..H8) and registers the image id 'thumbnail'.\n- analyze_image: ask the MedGemma pathology vision model a focused question about one image id.\n- get_patient_record: structured clinical and pathology data (answer-revealing fields are withheld).\n\nPolicy:\n- Start with open_slide, then ask analyze_image focused questions about the 'thumbnail' (the only image available). Ask several specific questions, one finding at a time.\n- Ground every claim in tool outputs. Only cite findings that a tool output actually stated; never describe image features that no analyze_image answer reported. Prefer evidence from the tools over assumptions about what is typical for this kind of tumor. If the evidence is inconclusive, say so in the rationale and choose the option best supported by what the tools reported.\n- You may make several tool calls in the same turn (for example, two analyze_image calls) to save turns.\n- Do not repeat the same call with the same arguments.\n- Budget: at most 8 model turns and 16 tool calls for this question.\n- Finish by calling submit_answer exactly once with the option letter and a short evidence list; each evidence item must cite an image id (e.g. \"thumbnail: tumor occupies most of the section\") or a record field."
+  }
+ },
+ "task_message": "Patient ID: 001\nSlide ID: PrimaryTumor_HE_001\n\nQuestion: Is there perineural invasion?\n\nOptions:\nA) Yes\nB) No\nC) Cannot be determined\n\nInvestigate with the tools, then call submit_answer.",
+ "thumbnail_prompts": {
+  "blank_image": "The image is a low-magnification thumbnail of an H&E-stained whole-slide image of the primary tumor resection from a head and neck cancer patient.\n\nQuestion: Is there perineural invasion?\n\nOptions:\nA) Yes\nB) No\nC) Cannot be determined\n\nRespond with only the letter of the single best option.",
+  "mtbbench_image": "The image is a low-magnification view of an H&E-stained whole-slide image of the primary tumor resection from a head and neck cancer patient.\n\nQuestion: Is there perineural invasion?\n\nOptions:\nA) Yes\nB) No\nC) Cannot be determined\n\nRespond with only the letter of the single best option.",
+  "text_only": "No image is available. The question concerns the H&E-stained primary tumor resection of a head and neck cancer patient.\n\nQuestion: Is there perineural invasion?\n\nOptions:\nA) Yes\nB) No\nC) Cannot be determined\n\nRespond with only the letter of the single best option.",
+  "thumbnail": "The image is a low-magnification thumbnail of an H&E-stained whole-slide image of the primary tumor resection from a head and neck cancer patient.\n\nQuestion: Is there perineural invasion?\n\nOptions:\nA) Yes\nB) No\nC) Cannot be determined\n\nRespond with only the letter of the single best option."
+ },
+ "tool_names": {
+  "agent": [
+   "get_patient_record",
+   "open_slide",
+   "get_crop",
+   "analyze_image"
+  ],
+  "agent_conch": [
+   "get_patient_record",
+   "open_slide",
+   "get_crop",
+   "analyze_image",
+   "classify_crop"
+  ],
+  "agent_no_localizer": [
+   "get_patient_record",
+   "open_slide",
+   "analyze_image"
+  ]
+ }
+}

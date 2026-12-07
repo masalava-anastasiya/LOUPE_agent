@@ -1,0 +1,12 @@
+# Routed-agent decision-rule grid, written BEFORE any routed-agent result exists (2026-12-05).
+# scripts/fit_router.py evaluates every rule below on the DEV split only (Phase 1 with --planner-mode none, no
+# Gemini) and writes the selected rule to configs/router_frozen.yaml. Test labels are never read.
+# Rules (loupe.agent.router.decide_invasion): per invasion type, present_conch = screen score > tau,
+# present_vlm = (#inspect verdicts == present) >= m; conch_only / vlm_only / and / or; vote = +1 per present
+# verdict, -1 per absent verdict, +/-1 for present_conch, present iff sum > 0. Histologic-type questions always use
+# the screen's top option, so only invasion questions differ between rules.
+families: [conch_only, vlm_only, and, or, vote]
+tau: [0.3, 0.4, 0.5, 0.6, 0.7]
+m: [1, 2, 3]
+# Enumeration order: family (as listed), then tau (as listed), then m (as listed).
+selection: "highest dev accuracy over all dev questions; ties -> the rule enumerated first"

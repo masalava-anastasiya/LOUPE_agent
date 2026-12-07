@@ -1,0 +1,2 @@
+[{"patient_id": "001", "value": 13.1, "unit": "g/dL", "analyte_name": "Hemoglobin"},
+ {"patient_id": "001", "value": 7.2, "unit": "10^9/L", "analyte_name": "Leukocytes"}]

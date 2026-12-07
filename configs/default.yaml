@@ -1,0 +1,103 @@
+# Default configuration. Secrets come from env vars (GEMINI_API_KEY, HF_TOKEN), never here.
+seed: 0
+
+paths:
+  data_dir: data
+  hancock_dir: data/hancock            # StructuredData/, WSIs (*.svs) extracted per patient
+  mtbbench_dir: data/mtbbench          # questions_hancock_bench.json (+ data/hancock/cases/<id>/ images)
+  cache_dir: cache
+  outputs_dir: outputs
+  results_dir: results
+  hf_home: cache/huggingface           # model weights (gitignored)
+  slides_dir: data/hancock/WSI         # downloaded subset slides (<kind>/<slide_id>.svs)
+  crops_dir: outputs/crops             # thumbnails, grid overlays, crops (<slide_id>/...)
+  analyzer_cache_dir: cache/analyzer
+  tool_log: outputs/logs/tool_calls.jsonl
+
+hancock:
+  # Public bulk archives (CC BY 4.0). Archives support HTTP range requests, so single
+  # .svs members can be extracted without downloading whole zips.
+  base_url: https://data.fau.de/public/24/87/322108724/
+
+mtbbench:
+  hf_repo: EeshaanJain/MTBBench
+  questions_file: questions_hancock_bench.json
+
+models:
+  # Verified 2026-11-19 with scripts/check_gemini.py (text + function calling OK, ~1.6 s per tool round trip).
+  # Alternative: gemini-3.5-flash (tool calling OK but 54-68 s). gemini-2.5-* returns 404 for new users.
+  planner_model: gemini-3.5-flash-lite
+  planner_timeout_s: 60
+  planner_temperature: 0.0     # non-zero values enter the planner cache key; runs go to <variant>_t{T}_s{seed}/
+  analyzer_model: google/medgemma-4b-it
+  analyzer: medgemma_4b        # default analyzer name in configs/analyzers.yaml (scripts: --analyzer NAME)
+  analyzer_registry: configs/analyzers.yaml
+  analyzer_dtype: bfloat16
+  max_new_tokens: 256
+
+tools:
+  thumb_max: 1024          # thumbnail longest side (px)
+  grid_rows: 8
+  grid_cols: 8
+  crop_size: 896           # MedGemma normalises images to 896x896 (model card)
+  tissue_min_frac: 0.05    # cells with less tissue are flagged as background
+  analyzer_system_prompt: "You are an expert pathologist."
+  analyzer_prompt_mode: legacy   # legacy (original suffix) | neutral (configs/analyzer_prompts.yaml, FINAL verdicts)
+  analyzer_prompts: configs/analyzer_prompts.yaml
+  humanize_record_codes: false   # true -> coded record values reworded per configs/record_codes.yaml
+  record_codes: configs/record_codes.yaml
+  # Fields withheld from the record retriever because they directly encode the answers of the
+  # H&E subset questions (Q0 histologic type, Q1 perineural / lymphovascular / vascular invasion).
+  excluded_fields: [histologic_type, perineural_invasion_Pn, lymphovascular_invasion_L, vascular_invasion_V]
+
+agent:
+  use_localizer: true          # false = no-localizer ablation (no get_crop; thumbnail only)
+  max_steps: 12                # planner model turns per question (last one forces submit_answer);
+                               # 8 was too few: the planner made ~1 call per turn in debugging
+  max_tool_calls: 16           # tool executions per question
+  max_total_tokens: 200000     # prompt + output tokens summed over turns
+  analyzer_max_new_tokens: 160 # MedGemma answers to the planner ("at most three sentences")
+  planner_cache_dir: cache/planner
+  planner_sees_images: false   # decision: image content reaches Gemini only via MedGemma's text
+  routed:                      # agent_routed (loupe/agent/router.py); presets below override single keys
+    planner_mode: gemini       # gemini | none (none = Phase 1 + rule only, no Gemini calls; --planner-mode)
+    use_record: true
+    use_screen: true
+    use_zoom: true
+    n_inspect: 3               # crops inspected per finding (the screen's top crops)
+    max_extra_calls: 4         # Phase 2 tool calls (inspect / get_patient_record)
+    max_phase2_turns: 4        # Phase 2 Gemini turns (the last one forces submit_answer)
+    analyzer_prompt_mode: neutral
+    humanize_record_codes: true
+    # Phase 1 inspect questions (wrapped by the neutral template; invasion questions use the polarity check,
+    # whose fixed wording is in configs/analyzer_prompts.yaml)
+    q0_inspect_question: "Is the tumor in this field consistent with {option}?"
+    q0_inspect_question_no_screen: "Which of these best describes the tumor in this field: {options}?"
+    q1_inspect_question: "Is there {finding} invasion in this field?"
+    # use_screen: false only. mcq_vote: histologic-type questions ask the MCQ on the top-3 tissue crops
+    # (VLM-direct prompt, vlm_direct.crop_preamble) and propose the majority vote (ties -> earliest letter);
+    # none: no proposal (Gemini decides; --planner-mode none gives no answer).
+    q0_no_screen_proposal: mcq_vote
+    rule: {family: conch_only, tau: 0.5, m: 1}   # default rule = frozen CONCH-direct decision
+    rule_file: configs/router_frozen.yaml        # if present (written by scripts/fit_router.py) it replaces `rule`
+  record_only:                 # record_only variant (Gemini + get_patient_record, no images)
+    humanize_record_codes: true  # same record wording as the routed variants (configs/record_codes.yaml)
+  routed_presets:
+    agent_routed: {}
+    agent_routed_no_screen: {use_screen: false}
+    agent_routed_no_record: {use_record: false}
+    agent_routed_no_zoom: {use_zoom: false}
+
+replay:                        # scripts/replay_analyzer.py
+  answer_budget: 160           # = agent.analyzer_max_new_tokens (the agent's analyzer calls)
+  framing_prefix: "Look carefully at this H&E image. "
+  framing_suffix: " If you are not sure, say so."
+  sample_temperature: 0.7      # --samples N: extra sampled answers (greedy analyzers switch to sampling)
+  sample_top_p: 0.95
+
+vlm_direct:                    # scripts/vlm_direct.py (crops/magnifications: configs/conch_frozen.yaml)
+  answer_budget: 32            # as the thumbnail baseline (thinking models add think_budget)
+  crop_preamble: "The image is a {magnification}x field of view from an H&E-stained whole-slide image of the primary tumor resection from a head and neck cancer patient."
+
+eval:
+  subset_size: 30
